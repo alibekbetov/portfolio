@@ -1140,55 +1140,12 @@
 <div class="no-print" style="position:fixed;bottom:28px;right:28px;z-index:9999;display:none;">
 </div>
 
-<!-- ═══ GOOGLE TRANSLATE WIDGET ═══ -->
-<div class="no-print" id="translate-btn" style="
-  position: fixed;
-  top: 18px;
-  right: 22px;
-  z-index: 10000;
-  background: #1F2D3D;
-  border-radius: 6px;
-  padding: 6px 12px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
-">
-  <span style="font-family:Inter,sans-serif;font-size:8pt;color:#C9A84C;font-weight:700;letter-spacing:0.1em;">🌐 RU</span>
-  <div id="google_translate_element"></div>
+<!-- ═══ LANGUAGE TOGGLE ═══ -->
+<div class="no-print" style="position:fixed;top:18px;right:22px;z-index:10000;background:#1F2D3D;border-radius:6px;padding:6px 14px;box-shadow:0 2px 8px rgba(0,0,0,0.25);display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:8pt;font-weight:700;letter-spacing:0.1em;">
+  <span style="color:#C9A84C;">EN</span>
+  <span style="color:rgba(255,255,255,0.3);">|</span>
+  <a href="index_ru.html" style="color:rgba(255,255,255,0.55);text-decoration:none;" onmouseover="this.style.color='#C9A84C'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">RU</a>
 </div>
-
-<style>
-  /* Clean up the Google Translate widget appearance */
-  .goog-te-gadget { font-size: 0 !important; }
-  .goog-te-gadget select {
-    font-family: Inter, sans-serif;
-    font-size: 8pt;
-    background: transparent;
-    color: #fff;
-    border: none;
-    outline: none;
-    cursor: pointer;
-    padding: 0;
-  }
-  .goog-te-gadget select option { color: #000; background: #fff; }
-  .goog-logo-link, .goog-te-gadget span { display: none !important; }
-  /* Hide the top banner Google Translate adds */
-  .goog-te-banner-frame { display: none !important; }
-  body { top: 0 !important; }
-</style>
-
-<script type="text/javascript">
-  function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-      pageLanguage: 'en',
-      includedLanguages: 'ru',
-      layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-      autoDisplay: false
-    }, 'google_translate_element');
-  }
-</script>
-<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
