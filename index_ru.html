@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karrieredossier — Алибек Нурмагамбетов</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ─── Variables ─────────────────────────────────── */
+  :root {
+    --navy:      #1F2D3D;
+    --navy2:     #26384C;
+    --gold:      #C9A84C;
+    --gold-lt:   #E8D090;
+    --grey:      #8090A0;
+    --border:    #D0D5DC;
+    --light:     #F5F6F8;
+    --white:     #FFFFFF;
+    --body:      #2C2C2C;
+    --muted:     #666666;
+    --serif:     'Playfair Display', Georgia, serif;
+    --sans:      'Inter', Arial, sans-serif;
+  }
+
+  /* ─── Reset ─────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 10pt; }
+  body { font-family: var(--sans); color: var(--body); background: #fff; user-select: none; -webkit-user-select: none; }
+
+  /* ─── Utilities ─────────────────────────────────── */
+  .page { width: 210mm; min-height: 297mm; margin: 0 auto 0; padding: 18mm 18mm 16mm; position: relative; background: #fff; }
+  .page-break { page-break-after: always; break-after: page; }
+  .navy-bar { background: var(--navy); color: #fff; padding: 10pt 16pt; margin: 14pt 0 10pt; }
+  .navy-bar h2 { font-family: var(--serif); font-size: 16pt; font-weight: 600; letter-spacing: 0.02em; }
+  .navy-bar .ch-num { color: var(--gold); margin-right: 8pt; }
+  .section-label { font-family: var(--sans); font-size: 7pt; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); margin-bottom: 4pt; }
+  .gold-line { border: none; border-top: 2pt solid var(--gold); margin: 10pt 0; }
+  .thin-line  { border: none; border-top: 0.5pt solid var(--border); margin: 8pt 0; }
+  .mt4 { margin-top: 4pt; } .mt8 { margin-top: 8pt; } .mt12 { margin-top: 12pt; } .mt16 { margin-top: 16pt; } .mt20 { margin-top: 20pt; }
+  .mb4 { margin-bottom: 4pt; } .mb8 { margin-bottom: 8pt; } .mb12 { margin-bottom: 12pt; }
+  p { line-height: 1.65; font-size: 9.5pt; margin-bottom: 7pt; }
+  strong { font-weight: 600; }
+
+  /* ─── COVER PAGE ─────────────────────────────────── */
+  .cover { background: var(--navy); color: #fff; min-height: 297mm; width: 210mm; margin: 0 auto; padding: 0; display: flex; flex-direction: column; position: relative; }
+  .cover-sidebar { width: 6mm; background: var(--gold); flex-shrink: 0; position: absolute; left: 0; top: 0; bottom: 0; }
+  .cover-inner { padding: 22mm 78mm 22mm 30mm; flex: 1; display: flex; flex-direction: column; }
+  .cover-eyebrow { font-family: var(--sans); font-size: 7.5pt; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 10pt; }
+  .cover-title { font-family: var(--serif); font-size: 38pt; font-weight: 700; line-height: 1.1; color: #fff; margin-bottom: 6pt; }
+  .cover-sub { font-family: var(--serif); font-size: 16pt; font-weight: 400; color: var(--gold-lt); margin-bottom: 20pt; font-style: italic; }
+  .cover-divider { width: 60mm; height: 1.5pt; background: var(--gold); margin: 20pt 0; }
+  .cover-name { font-family: var(--serif); font-size: 28pt; font-weight: 700; color: #fff; margin-bottom: 5pt; }
+  .cover-tagline { font-family: var(--sans); font-size: 9.5pt; font-weight: 400; color: rgba(255,255,255,0.7); letter-spacing: 0.05em; margin-bottom: 3pt; }
+  .cover-photo-box { width: 46mm; height: 56mm; border: 2pt solid rgba(255,255,255,0.25); border-radius: 4pt; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.06); position: absolute; right: 22mm; top: 26mm; overflow: hidden; }
+  .cover-photo-box img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; border-radius: 2pt; }
+  .cover-metrics { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; margin-top: auto; border: 1pt solid rgba(255,255,255,0.15); }
+  .cover-metric { padding: 10pt 12pt; border-right: 1pt solid rgba(255,255,255,0.15); }
+  .cover-metric:last-child { border-right: none; }
+  .cover-metric-val { font-family: var(--serif); font-size: 20pt; font-weight: 700; color: var(--gold); }
+  .cover-metric-lbl { font-size: 7pt; color: rgba(255,255,255,0.6); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2pt; }
+  .cover-footer { margin-top: 14pt; padding-top: 10pt; border-top: 1pt solid rgba(255,255,255,0.15); display: flex; justify-content: space-between; align-items: center; }
+  .cover-footer-left { font-size: 7.5pt; color: rgba(255,255,255,0.5); }
+  .cover-footer-right { font-size: 7.5pt; color: rgba(255,255,255,0.4); font-style: italic; }
+
+  /* ─── TOC ────────────────────────────────────────── */
+  .toc-title { font-family: var(--serif); font-size: 22pt; color: var(--navy); margin-bottom: 16pt; }
+  .toc-section { margin-bottom: 4pt; }
+  .toc-row { display: flex; align-items: baseline; border-bottom: 0.5pt dotted var(--border); padding: 3.5pt 0; text-decoration: none; color: inherit; cursor: pointer; transition: background 0.15s; }
+  a.toc-row:hover { background: #f0f2f5; }
+  a.toc-row:hover .toc-num { color: var(--navy); }
+  .toc-num { font-size: 8pt; font-weight: 700; color: var(--gold); width: 24pt; flex-shrink: 0; }
+  .toc-label { font-size: 9pt; color: var(--navy); flex: 1; font-weight: 500; }
+  .toc-sub { font-size: 7.5pt; color: var(--muted); }
+  .toc-pg { font-size: 8pt; color: var(--muted); }
+  .toc-group-title { font-family: var(--serif); font-size: 10pt; color: var(--navy); font-weight: 600; margin: 10pt 0 3pt; padding-bottom: 2pt; border-bottom: 1pt solid var(--navy); }
+
+  /* ─── EXEC DASHBOARD ─────────────────────────────── */
+  .dashboard-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8pt; margin: 10pt 0; }
+  .metric-card { background: var(--light); border-left: 3pt solid var(--navy); padding: 12pt 14pt; }
+  .metric-card.gold { border-left-color: var(--gold); }
+  .metric-val { font-family: var(--serif); font-size: 26pt; font-weight: 700; color: var(--navy); line-height: 1; }
+  .metric-card.gold .metric-val { color: var(--gold); }
+  .metric-lbl { font-size: 7pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--grey); margin-top: 4pt; }
+  .metric-note { font-size: 7pt; color: var(--muted); margin-top: 2pt; font-style: italic; }
+
+  /* ─── TIMELINE ───────────────────────────────────── */
+  .timeline-wrap { position: relative; margin: 16pt 0; }
+  .timeline-line { position: absolute; top: 22pt; left: 0; right: 0; height: 2pt; background: linear-gradient(to right, var(--gold), var(--navy)); }
+  .timeline-nodes { display: flex; justify-content: space-between; position: relative; }
+  .timeline-node { display: flex; flex-direction: column; align-items: center; width: 80pt; text-align: center; }
+  .timeline-dot { width: 14pt; height: 14pt; border-radius: 50%; background: var(--navy); border: 2.5pt solid var(--gold); z-index: 1; flex-shrink: 0; margin-bottom: 6pt; }
+  .timeline-dot.current { background: var(--gold); }
+  .timeline-year { font-size: 7pt; font-weight: 700; color: var(--navy); }
+  .timeline-co { font-size: 7.5pt; font-weight: 600; color: var(--navy); margin-top: 4pt; line-height: 1.3; }
+  .timeline-role { font-size: 6.5pt; color: var(--muted); line-height: 1.3; margin-top: 2pt; }
+  .timeline-loc { font-size: 6pt; color: var(--gold); font-weight: 700; margin-top: 2pt; text-transform: uppercase; letter-spacing: 0.05em; }
+
+  /* ─── CHAPTER HEADER ─────────────────────────────── */
+  .chapter-header { background: var(--navy); color: #fff; margin: 0 -18mm 14pt; padding: 14pt 18mm; }
+  .chapter-eyebrow { font-size: 7pt; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 5pt; }
+  .chapter-title { font-family: var(--serif); font-size: 20pt; font-weight: 700; color: #fff; }
+  .chapter-meta { font-size: 8.5pt; color: rgba(255,255,255,0.65); margin-top: 5pt; }
+  .chapter-meta span { color: rgba(255,255,255,0.45); margin: 0 6pt; }
+
+  /* ─── ROLE METRICS ───────────────────────────────── */
+  .role-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin: 10pt 0 14pt; }
+  .role-metric { text-align: center; border: 0.5pt solid var(--border); padding: 8pt 4pt; background: var(--light); }
+  .role-metric-val { font-family: var(--serif); font-size: 18pt; font-weight: 700; color: var(--navy); }
+  .role-metric-lbl { font-size: 6.5pt; font-weight: 700; color: var(--grey); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 3pt; }
+
+  /* ─── BULLETS ────────────────────────────────────── */
+  .bullets { list-style: none; padding: 0; margin: 6pt 0; }
+  .bullets li { padding: 3pt 0 3pt 14pt; position: relative; font-size: 9pt; line-height: 1.55; color: var(--body); }
+  .bullets li::before { content: "▸"; position: absolute; left: 0; color: var(--gold); font-size: 8pt; top: 4pt; }
+  .bullets li strong { color: var(--navy); }
+
+  /* ─── SECTION HEADINGS ───────────────────────────── */
+  h3.section-h { font-family: var(--sans); font-size: 9pt; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--navy); border-bottom: 1pt solid var(--gold); padding-bottom: 3pt; margin: 12pt 0 6pt; }
+  h4.sub-h { font-family: var(--sans); font-size: 9pt; font-weight: 600; color: var(--navy); margin: 10pt 0 4pt; }
+
+  /* ─── STAR TABLE ─────────────────────────────────── */
+  .star-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt 20pt; margin: 6pt 0; }
+  .star-row { display: flex; align-items: center; padding: 4pt 0; border-bottom: 0.5pt solid var(--border); }
+  .star-label { font-size: 9pt; color: var(--body); flex: 1; }
+  .stars { color: var(--gold); font-size: 10pt; letter-spacing: 1pt; }
+  .stars-empty { color: var(--border); }
+
+  /* ─── RECOMMENDATIONS ────────────────────────────── */
+  .rec-card { border: 0.5pt solid var(--border); margin-bottom: 12pt; }
+  .rec-header { background: var(--navy); color: #fff; padding: 10pt 14pt; display: flex; justify-content: space-between; align-items: flex-start; }
+  .rec-name { font-family: var(--serif); font-size: 13pt; font-weight: 600; color: #fff; }
+  .rec-title { font-size: 7.5pt; color: rgba(255,255,255,0.7); margin-top: 3pt; }
+  .rec-org { font-size: 7.5pt; color: var(--gold); margin-top: 2pt; }
+  .rec-date { font-size: 7pt; color: rgba(255,255,255,0.45); text-align: right; }
+  .rec-body { padding: 12pt 14pt; }
+  .rec-quote { font-family: var(--serif); font-size: 10.5pt; font-style: italic; color: var(--navy); line-height: 1.6; border-left: 3pt solid var(--gold); padding-left: 12pt; margin-bottom: 10pt; }
+  .rec-body p { font-size: 8.5pt; color: var(--muted); }
+
+  /* ─── STAR STORY ─────────────────────────────────── */
+  .star-story { margin-bottom: 16pt; }
+  .star-story-title { font-family: var(--serif); font-size: 11pt; font-weight: 600; color: var(--navy); margin-bottom: 8pt; }
+  .star-table { width: 100%; border-collapse: collapse; }
+  .star-table td { vertical-align: top; padding: 6pt 8pt; border-bottom: 0.5pt solid var(--border); font-size: 8.5pt; line-height: 1.6; }
+  .star-table tr:last-child td { border-bottom: none; }
+  .star-tag { font-weight: 700; color: var(--gold); text-transform: uppercase; font-size: 7pt; letter-spacing: 0.1em; width: 60pt; background: var(--light); }
+
+  /* ─── ACHIEVEMENT TABLE ──────────────────────────── */
+  .ach-table { width: 100%; border-collapse: collapse; font-size: 8pt; }
+  .ach-table th { background: var(--navy); color: #fff; padding: 5pt 7pt; font-weight: 600; font-size: 7.5pt; text-align: left; }
+  .ach-table td { padding: 5pt 7pt; border-bottom: 0.5pt solid var(--border); vertical-align: top; line-height: 1.45; }
+  .ach-table tr:nth-child(even) td { background: var(--light); }
+  .tier-1 { color: #2a7a2a; font-weight: 700; }
+  .tier-2 { color: #8B6914; font-weight: 700; }
+  .tier-3 { color: #1a5fa8; font-weight: 700; }
+
+  /* ─── EDU TABLE ──────────────────────────────────── */
+  .edu-table { width: 100%; border-collapse: collapse; margin: 8pt 0; }
+  .edu-table th { background: var(--navy); color: #fff; padding: 6pt 10pt; font-size: 8pt; font-weight: 600; text-align: left; }
+  .edu-table td { padding: 7pt 10pt; border-bottom: 0.5pt solid var(--border); font-size: 9pt; }
+  .edu-table tr:nth-child(even) td { background: var(--light); }
+
+  /* ─── FLAGSHIP PROJECT ───────────────────────────── */
+  .project-card { border-left: 4pt solid var(--navy); padding: 8pt 12pt; margin-bottom: 14pt; background: var(--light); }
+  .project-title { font-family: var(--serif); font-size: 11pt; font-weight: 600; color: var(--navy); margin-bottom: 3pt; }
+  .project-tag { display: inline-block; background: var(--navy); color: #fff; font-size: 6.5pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 2pt 6pt; margin-bottom: 6pt; margin-right: 3pt; }
+  .project-tag.gold { background: var(--gold); color: var(--navy); }
+  .project-impact { font-size: 8.5pt; color: var(--muted); margin-top: 6pt; font-style: italic; border-top: 0.5pt solid var(--border); padding-top: 5pt; }
+
+  /* ─── PRINT ──────────────────────────────────────── */
+  @media print {
+    html { font-size: 10pt; }
+    body { background: #fff; }
+    .page { margin: 0; padding: 14mm 16mm 14mm; width: 100%; min-height: auto; }
+    .no-print { display: none !important; }
+    @page { size: A4; margin: 0; }
+    .page-break { page-break-after: always; break-after: page; }
+    .chapter-header { margin: 0 -16mm 14pt; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════ COVER PAGE -->
+<div class="cover page-break" style="position:relative;overflow:hidden;">
+  <div class="cover-sidebar"></div>
+  <div class="cover-inner">
+
+    <div class="cover-photo-box">
+      <img src="photo.jpg" alt="Алибек Нурмагамбетов" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;border-radius:2pt;">
+    </div>
+
+    <div class="cover-eyebrow">Karrieredossier</div>
+    <div class="cover-title">КАРЬЕРНОЕ<br>ДОСЬЕ<br>РУКОВОДИТЕЛЯ</div>
+    <div class="cover-sub">Полный цикл B2B-продаж · Привлечение новых клиентов · Управление ключевыми счетами</div>
+    <div class="cover-divider"></div>
+    <div class="cover-name">Алибек Нурмагамбетов</div>
+    <div class="cover-tagline" style="margin-top:8pt;">Гамбург, Германия &nbsp;|&nbsp; <a href="mailto:alibek.nurmagambetov@outlook.com" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.35);">alibek.nurmagambetov@outlook.com</a></div>
+    <div class="cover-tagline"><a href="https://linkedin.com/in/bekbetov" target="_blank" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.35);">linkedin.com/in/bekbetov</a></div>
+
+    <div style="margin-top:30pt;">
+      <div style="font-size:7pt;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:8pt;">Ключевые показатели карьеры</div>
+      <div class="cover-metrics">
+        <div class="cover-metric">
+          <div class="cover-metric-val">7+</div>
+          <div class="cover-metric-lbl">Лет опыта</div>
+        </div>
+        <div class="cover-metric">
+          <div class="cover-metric-val">4</div>
+          <div class="cover-metric-lbl">Страны</div>
+        </div>
+        <div class="cover-metric">
+          <div class="cover-metric-val">€5M+</div>
+          <div class="cover-metric-lbl">Коммерческий трубопровод</div>
+        </div>
+        <div class="cover-metric">
+          <div class="cover-metric-val">100+</div>
+          <div class="cover-metric-lbl">Сотрудников под руководством</div>
+        </div>
+        <div class="cover-metric">
+          <div class="cover-metric-val">MSc</div>
+          <div class="cover-metric-lbl">HSBA Гамбург 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cover-footer">
+      <div class="cover-footer-left">Конфиденциально &nbsp;·&nbsp; Только для целей трудоустройства</div>
+      <div class="cover-footer-right">Июнь 2026</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ СОДЕРЖАНИЕ -->
+<div class="page page-break">
+  <div class="section-label">Karrieredossier</div>
+  <div class="toc-title">Содержание</div>
+  <div class="thin-line"></div>
+
+  <div class="toc-group-title">Часть I — Обо мне</div>
+  <a class="toc-row" href="#s01"><span class="toc-num">01</span><span class="toc-label">Биография руководителя</span><span class="toc-sub">Обзор карьерного пути</span></a>
+  <a class="toc-row" href="#s02"><span class="toc-num">02</span><span class="toc-label">Аналитическая панель</span><span class="toc-sub">Ключевые показатели карьеры</span></a>
+  <a class="toc-row" href="#s03"><span class="toc-num">03</span><span class="toc-label">Хронология карьеры</span><span class="toc-sub">Визуальный путь в 4 странах</span></a>
+  <a class="toc-row" href="#s04"><span class="toc-num">04</span><span class="toc-label">Карьерный нарратив</span><span class="toc-sub">Логика каждого карьерного решения</span></a>
+
+  <div class="toc-group-title">Часть II — Что я сделал</div>
+  <a class="toc-row" href="#s08"><span class="toc-num">05</span><span class="toc-label">Astana Stroi Invest / DAL Group — Менеджер по развитию бизнеса</span><span class="toc-sub">Казахстан и Европа · 2019–2023</span></a>
+  <a class="toc-row" href="#s05"><span class="toc-num">06</span><span class="toc-label">Amazon — Менеджер по операционной деятельности</span><span class="toc-sub">Брейзлтон, Джорджия, США · 2017–2018</span></a>
+  <a class="toc-row" href="#s06"><span class="toc-num">07</span><span class="toc-label">Bridgestone Americas — Менеджер по продажам</span><span class="toc-sub">Атланта, Джорджия, США · 2014–2017</span></a>
+  <a class="toc-row" href="#s09"><span class="toc-num">08</span><span class="toc-label">Ключевые проекты</span><span class="toc-sub">Прогноз жилья · Оптимизация Amazon · Hapag-Lloyd</span></a>
+  <a class="toc-row" href="#s10"><span class="toc-num">10</span><span class="toc-label">Философия лидерства</span><span class="toc-sub">Формирование команды, развитие талантов, коучинг</span></a>
+
+  <div class="toc-group-title">Часть III — Что говорят другие</div>
+  <a class="toc-row" href="#s11"><span class="toc-num">11</span><span class="toc-label">Рекомендательные письма</span><span class="toc-sub">Проф. д-р Макс Йонс · Проф. д-р Алькис Отто · Проф. д-р Гётц Греве · Astana Stroi Invest</span></a>
+
+  <div class="toc-group-title">Часть IV — Образование и компетенции</div>
+  <a class="toc-row" href="#s12"><span class="toc-num">12</span><span class="toc-label">Образование</span><span class="toc-sub">HSBA Гамбург · Университет Кеннесо · Университет штата Джорджия</span></a>
+  <a class="toc-row" href="#s13"><span class="toc-num">13</span><span class="toc-label">Магистерская диссертация</span><span class="toc-sub">«Влияние ценовых вариаций на вовлечённость и привлечение пользователей в маркетплейсе Steam»</span></a>
+  <a class="toc-row" href="#s14"><span class="toc-num">14</span><span class="toc-label">Матрица навыков</span><span class="toc-sub">Языки · Инструменты · Компетенции</span></a>
+
+  <div class="toc-group-title">Часть V — Библиотека достижений</div>
+  <a class="toc-row" href="#s15"><span class="toc-num">15</span><span class="toc-label">Библиотека достижений</span><span class="toc-sub">34 достижения в 5 ролях, по компетенциям и уровням достоверности</span></a>
+  <a class="toc-row" href="#s16"><span class="toc-num">16</span><span class="toc-label">Библиотека STAR-историй</span><span class="toc-sub">5 историй для интервью — все Уровня 1 или 2</span></a>
+  <a class="toc-row" href="#s17"><span class="toc-num">17</span><span class="toc-label">Приложение</span><span class="toc-sub">Оригиналы документов — дипломы, сертификаты, рекомендации</span></a>
+
+  <div style="margin-top:20pt;padding:10pt 14pt;background:var(--light);border-left:3pt solid var(--gold);">
+    <div style="font-size:7.5pt;font-weight:700;color:var(--navy);margin-bottom:3pt;">КАК ПОЛЬЗОВАТЬСЯ ЭТИМ ДОКУМЕНТОМ</div>
+    <p style="font-size:8pt;color:var(--muted);margin:0;">Это досье является единственным достоверным источником для всех резюме, сопроводительных писем и ответов на собеседовании. Все количественные утверждения имеют уровень достоверности: <strong>У1</strong> = подтверждено (рекомендательное письмо / официальный документ), <strong>У2</strong> = обоснованная оценка (восстановлено по памяти + отраслевые ориентиры), <strong>У3</strong> = качественное. Числа У1 можно называть уверенно; У2 — в виде диапазонов.</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 01 БИОГРАФИЯ -->
+<div class="page page-break">
+  <div class="section-label">Часть I · Обо мне</div>
+  <div id="s01" class="navy-bar"><h2><span class="ch-num">01</span>Биография руководителя</h2></div>
+
+  <p>Я профессионал в B2B-продажах с опытом более 7 лет — провожу полный коммерческий цикл: самостоятельно формирую воронку, провожу многосторонние переговоры, разрабатываю бизнес-кейсы и коммерческие предложения, закрываю сложные сделки с топ-менеджерами на европейских и рынках СНГ. Я стабильно выполнял планы по выручке, управлял многомиллионными воронками и выстраивал долгосрочные отношения с лицами, принимающими решения, в логистике, инфраструктуре, энергетике и профессиональных услугах. Я комфортно чувствую себя в условиях, где нет входящих запросов, нет готового сценария и нет поддержки: есть территория и число, которое нужно выполнить.</p>
+
+  <p>Карьеру в продажах я начал в Bridgestone Americas, выполняя годовой план $5,8 млн на четырёх торговых точках в Атланте. Я самостоятельно сформировал корпоративный портфель флотских клиентов через холодный аутрич и рекомендации, а также улучшил удержание клиентов на 20%, применяя к работе с действующими счетами ту же дисциплину, что и к поиску новых. Затем была Amazon, где я руководил командой 100+ человек на одном из крупнейших фулфилмент-центров компании и добился роста пропускной способности на 15–18% за счёт перестройки процессов на основе данных. Эта роль дала мне практическое понимание ограничений цепочек поставок и того, что означают обязательства по срокам доставки на операционном уровне, — знание, которое прямо применяется в переговорах с клиентами в логистике и продажах.</p>
+
+  <p>Последнее место работы — Astana Stroi Invest (DAL Group Holding): я самостоятельно формировал и вёл годовую воронку EUR 5M+ из 40+ новых возможностей, управляя полным циклом от холодного аутрича и квалификации до обнаружения, предложения, многосторонних переговоров и закрытия сделок стоимостью EUR 500K–2M. Воронку я генерировал самостоятельно через целевой аутрич без входящих запросов и маркетинговой поддержки, разрабатывая бespoke-предложения и ROI-модели для каждой возможности.</p>
+
+  <p>В 2025 году получил степень магистра в области развития бизнеса в HSBA Hamburg, также имею степень бакалавра по экономике Университета Кеннесо. Носитель английского и русского языков, рабочий немецкий. Базируюсь в Гамбурге, имею полное право на работу в ЕС без спонсорства.</p>
+
+  <div class="gold-line mt12"></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt;margin-top:10pt;">
+    <div>
+      <div class="section-label">Ключевые компетенции</div>
+      <ul class="bullets" style="margin-top:4pt;">
+        <li>Коммерческая стратегия и управление воронкой</li>
+        <li>Финансовое и демандовое прогнозирование</li>
+        <li>Анализ рынков и конкурентов</li>
+        <li>Разработка инвестиционных кейсов</li>
+      </ul>
+    </div>
+    <div>
+      <div class="section-label">Отрасли</div>
+      <ul class="bullets" style="margin-top:4pt;">
+        <li>Инвестиционный промоушн и ПИИ</li>
+        <li>Строительство и недвижимость</li>
+        <li>Электронная коммерция и фулфилмент</li>
+        <li>Автомобильная розница</li>
+        <li>ВИЭ и инфраструктура</li>
+      </ul>
+    </div>
+    <div>
+      <div class="section-label">Языки и локация</div>
+      <ul class="bullets" style="margin-top:4pt;">
+        <li>Английский — носитель / билингв</li>
+        <li>Русский — носитель / билингв</li>
+        <li>Немецкий — B1–B2 рабочий</li>
+        <li>Гамбург, Германия</li>
+        <li>Право на работу в ЕС</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 02 ПАНЕЛЬ -->
+<div class="page page-break">
+  <div class="section-label">Часть I · Обо мне</div>
+  <div id="s02" class="navy-bar"><h2><span class="ch-num">02</span>Аналитическая панель</h2></div>
+
+  <div class="dashboard-grid">
+    <div class="metric-card">
+      <div class="metric-val">7+</div>
+      <div class="metric-lbl">Лет профессионального опыта</div>
+      <div class="metric-note">США → Казахстан → Германия</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">4</div>
+      <div class="metric-lbl">Страны работы</div>
+      <div class="metric-note">США · Казахстан · СНГ · Германия</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">5</div>
+      <div class="metric-lbl">Различных ролей</div>
+      <div class="metric-note">Розница · Операции · Гос. · Частный · Академия</div>
+    </div>
+    <div class="metric-card gold">
+      <div class="metric-val">€5M+</div>
+      <div class="metric-lbl">Коммерческая воронка</div>
+      <div class="metric-note">Ежегодно · Astana Stroi Invest / DAL Group</div>
+    </div>
+    <div class="metric-card gold">
+      <div class="metric-val">$5.8M</div>
+      <div class="metric-lbl">Портфель розничной выручки</div>
+      <div class="metric-note">4 магазина · Bridgestone Americas · Атланта</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">100+</div>
+      <div class="metric-lbl">Сотрудников под управлением</div>
+      <div class="metric-note">Amazon MGE1 · Брейзлтон, Джорджия</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">4/5</div>
+      <div class="metric-lbl">Помощников повышено в должности</div>
+      <div class="metric-note">80% внутреннего продвижения · Amazon</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">15–18%</div>
+      <div class="metric-lbl">Рост выручки (г/г)</div>
+      <div class="metric-note">Год 2 · Bridgestone · прирост $870K–$1M</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">40+</div>
+      <div class="metric-lbl">Инвестиционных предложений</div>
+      <div class="metric-note">Бизнес-кейсы · Astana Stroi Invest</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">4</div>
+      <div class="metric-lbl">Рекомендательных письма</div>
+      <div class="metric-note">3× профессора HSBA · 1× директор / основатель компании</div>
+    </div>
+  </div>
+
+  <div class="gold-line mt12"></div>
+  <h3 class="section-h mt8">Академические степени</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt;margin-top:8pt;">
+    <div style="background:var(--light);padding:10pt 12pt;border-left:3pt solid var(--navy);">
+      <div style="font-size:11pt;font-weight:700;font-family:var(--serif);color:var(--navy);">Магистр делового развития</div>
+      <div style="font-size:8pt;color:var(--gold);font-weight:600;margin-top:2pt;">HSBA Hamburg School of Business Administration</div>
+      <div style="font-size:7.5pt;color:var(--muted);margin-top:2pt;">Гамбург, Германия · Июль 2025 · Оценка за диссертацию: 2.0 (хорошо)</div>
+    </div>
+    <div style="background:var(--light);padding:10pt 12pt;border-left:3pt solid var(--grey);">
+      <div style="font-size:11pt;font-weight:700;font-family:var(--serif);color:var(--navy);">Бакалавр делового администрирования, Экономика</div>
+      <div style="font-size:8pt;color:var(--gold);font-weight:600;margin-top:2pt;">Университет Кеннесо · Колледж бизнеса Коулз</div>
+      <div style="font-size:7.5pt;color:var(--muted);margin-top:2pt;">Кеннесо, Джорджия, США · 10 мая 2016</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 03 ХРОНОЛОГИЯ -->
+<div class="page page-break">
+  <div class="section-label">Часть I · Обо мне</div>
+  <div id="s03" class="navy-bar"><h2><span class="ch-num">03</span>Хронология карьеры</h2></div>
+
+  <div class="timeline-wrap" style="margin:24pt 0 30pt;">
+    <div class="timeline-line"></div>
+    <div class="timeline-nodes">
+      <div class="timeline-node">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2013</div>
+        <div class="timeline-co">Университет штата Джорджия</div>
+        <div class="timeline-role">Ассоциированная степень, бизнес-администрирование</div>
+        <div class="timeline-loc">США</div>
+      </div>
+      <div class="timeline-node">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2014–2017</div>
+        <div class="timeline-co">Bridgestone Americas</div>
+        <div class="timeline-role">Менеджер по продажам, 4 магазина</div>
+        <div class="timeline-loc">США · Атланта</div>
+      </div>
+      <div class="timeline-node">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2016</div>
+        <div class="timeline-co">Университет Кеннесо</div>
+        <div class="timeline-role">BBA Экономика</div>
+        <div class="timeline-loc">США</div>
+      </div>
+      <div class="timeline-node">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2017–2018</div>
+        <div class="timeline-co">Amazon MGE1</div>
+        <div class="timeline-role">Менеджер по операциям</div>
+        <div class="timeline-loc">США · Брейзлтон, Джорджия</div>
+      </div>
+      <div class="timeline-node">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2019–2023</div>
+        <div class="timeline-co">Astana Stroi / DAL</div>
+        <div class="timeline-role">Аналитик BD · Воронка €5M+</div>
+        <div class="timeline-loc">Казахстан / ЕС</div>
+      </div>
+      <div class="timeline-node">
+        <div class="timeline-dot current"></div>
+        <div class="timeline-year">2025</div>
+        <div class="timeline-co">HSBA Гамбург</div>
+        <div class="timeline-role">MSc Развитие бизнеса</div>
+        <div class="timeline-loc">Германия · Гамбург</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:20pt;">
+    <h3 class="section-h">Карьера по географии</h3>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:6pt;margin-top:8pt;">
+      <div style="border:0.5pt solid var(--border);padding:8pt 10pt;text-align:center;background:var(--light);">
+        <div style="font-family:var(--serif);font-size:16pt;font-weight:700;color:var(--navy);">США</div>
+        <div style="font-size:7pt;color:var(--muted);margin-top:2pt;">Джорджия · 2013–2018</div>
+        <div style="font-size:7.5pt;color:var(--body);margin-top:4pt;">KSU · Bridgestone<br>Amazon MGE1</div>
+      </div>
+      <div style="border:0.5pt solid var(--border);padding:8pt 10pt;text-align:center;background:var(--light);">
+        <div style="font-family:var(--serif);font-size:16pt;font-weight:700;color:var(--navy);">KZ</div>
+        <div style="font-size:7pt;color:var(--muted);margin-top:2pt;">Казахстан · 2019–2023</div>
+        <div style="font-size:7.5pt;color:var(--body);margin-top:4pt;">Astana Stroi Invest</div>
+      </div>
+      <div style="border:0.5pt solid var(--border);padding:8pt 10pt;text-align:center;background:var(--light);">
+        <div style="font-family:var(--serif);font-size:16pt;font-weight:700;color:var(--navy);">ЕС/СНГ</div>
+        <div style="font-size:7pt;color:var(--muted);margin-top:2pt;">Европа · 2019–2023</div>
+        <div style="font-size:7.5pt;color:var(--body);margin-top:4pt;">Инвесторские отношения<br>Управление воронкой</div>
+      </div>
+      <div style="border:0.5pt solid var(--border);padding:8pt 10pt;text-align:center;background:var(--light);">
+        <div style="font-family:var(--serif);font-size:16pt;font-weight:700;color:var(--gold);">DE</div>
+        <div style="font-size:7pt;color:var(--muted);margin-top:2pt;">Германия · 2022 — н.в.</div>
+        <div style="font-size:7.5pt;color:var(--body);margin-top:4pt;">HSBA Гамбург<br>MSc 2025</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 04 НАРРАТИВ -->
+<div class="page page-break">
+  <div class="section-label">Часть I · Обо мне</div>
+  <div id="s04" class="navy-bar"><h2><span class="ch-num">04</span>Карьерный нарратив</h2></div>
+  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:10pt;">Коммерческая логика каждого карьерного решения — своими словами.</div>
+
+  <h4 class="sub-h">2013: Начало с основ бизнеса (Университет штата Джорджия)</h4>
+  <p>В США я приехал с желанием понять, как работают коммерческие организации — не в теории, а на практике. Ассоциированная степень в области бизнес-администрирования дала базу: бухгалтёрский учёт, экономику, маркетинг, операции. Я сразу начал искать способы применить полученные знания.</p>
+
+  <h4 class="sub-h">2014–2017: Учусь продавать и руководить людьми (Bridgestone Americas)</h4>
+  <p>Выбор Bridgestone в качестве менеджера по продажам был осознанным: я хотел понять коммерческую эффективность у самого основания — с P&L-ответственностью, реальными клиентскими отношениями и подотчётностью команды. Управление четырьмя магазинами на юго-западе Атланты потребовало одновременного развития в продажах, операциях, управлении персоналом и финансовой отчётности. Рост выручки на 15–18% во втором году был достигнут за счёт диагностики реальных ограничений: узкий сервисный ассортимент, непоследовательное поведение при дополнительных продажах и недоиспользованный потенциал пакетных предложений. Я нанял механиков, чтобы открыть новые сервисные направления, обучил персонал единому скрипту допродаж и внедрил пакеты «замена масла + шины». Параллельно выстраивал корпоративный флотской портфель с нуля — без лидов, без маркетинговой поддержки — выявляя местных операторов автопарков и коммерческие клиенты и выстраивая отношения до конвертации. Enterprise Auto Rental стал ключевым клиентом. К концу второго года удержание выросло на 20%, выручка прибавила около $870K–$1M по сравнению с предыдущим годом.</p>
+
+  <h4 class="sub-h">2017–2018: Операции в масштабе (Amazon MGE1)</h4>
+  <p>Amazon был другим вызовом: не рост выручки, а эффективность пропускной способности со 100+ людьми, площадью 55 000 кв. м и объёмом, который удваивался в период пиковых нагрузок. Перестройка зон возникла из простого наблюдения: мы назначали сотрудников по наличию, а не по возможностям, и самые быстрые исполнители не всегда работали в зонах с наибольшим объёмом. Я выгрузил индивидуальные данные о производительности каждого сотрудника по сканеру, составил профили и перестроил зональные назначения. Пропускная способность выросла на 15–18%, стоимость на единицу снизилась на 10–12% — результаты сохранились в период Prime Day и Q4. Ту же аналитическую логику я применял к своим помощникам-операторам: использовал данные о производительности для честных коучинговых разговоров, давал каждому возрастающую ответственность и отстаивал их продвижение внутри компании. Четверо из пяти были повышены.</p>
+
+  <h4 class="sub-h">2019–2023: Полный цикл продаж и воронка EUR 5M+ (Astana Stroi Invest)</h4>
+  <p>Роль в Astana Stroi Invest стала периодом наиболее глубокого аналитического развития. Построение инвестиционных кейсов с нуля — моделирование спроса, ценовой анализ, сценарное планирование, финансовые показатели — по 40+ предложениям в рамках годовой воронки EUR 5M+ сформировало структурированную, воспроизводимую коммерческую методологию, которую я привношу в каждый анализ. Параллельно MSc в HSBA потребовал добавить эконометрическую строгость: регрессионное моделирование, SARIMA и оценку ценовой эластичности. Это методы, связывающие бизнес-суждение с количественными доказательствами. Диссертация о динамике ценообразования в маркетплейсе Steam применила эту строгость к реальному, сложному набору данных из 80 000+ записей.</p>
+
+  <h4 class="sub-h">Куда я иду</h4>
+  <p>Я нацелен на роли в B2B-продажах, управлении ключевыми клиентами и развитии бизнеса в Европе, где закрытие сложных сделок, построение воронки с нуля и управление многосторонними отношениями на высшем уровне создают прямую коммерческую ценность. Меня особенно интересуют среды, где цикл продаж требует консультативного подхода, bespoke-коммерческих предложений и устойчивого управления отношениями. Гамбург — мой база, Европа — территория, у меня полное разрешение на работу в ЕС без спонсорства.</p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 08 ASTANA STROI -->
+<div class="page page-break">
+  <div class="section-label">Часть II · Что я сделал</div>
+  <div id="s08" class="chapter-header">
+    <div class="chapter-eyebrow">Глава 08 · B2B-продажи и развитие бизнеса</div>
+    <div class="chapter-title">Менеджер по развитию бизнеса</div>
+    <div class="chapter-meta">Astana Stroi Invest LLC (DAL Group Holding)<span>·</span>Казахстан и Европа<span>·</span>2019 – 2023</div>
+  </div>
+
+  <p>DAL Group Holding — диверсифицированный казахстанский конгломерат, работающий в строительстве, инфраструктуре, ВИЭ, логистике и коммерческой недвижимости. Я самостоятельно вёл полный цикл B2B-продаж, формируя и управляя годовой воронкой новых бизнес-возможностей EUR 5M+ — без входящих запросов и маркетинговой поддержки, со сделками на EUR 500K–2M каждая.</p>
+
+  <div class="role-metrics">
+    <div class="role-metric"><div class="role-metric-val">€5M+</div><div class="role-metric-lbl">Годовая воронка</div></div>
+    <div class="role-metric"><div class="role-metric-val">€500K–2M</div><div class="role-metric-lbl">Диапазон сделок</div></div>
+    <div class="role-metric"><div class="role-metric-val">40+</div><div class="role-metric-lbl">Возможностей в работе</div></div>
+    <div class="role-metric"><div class="role-metric-val">0</div><div class="role-metric-lbl">Входящих запросов</div></div>
+    <div class="role-metric"><div class="role-metric-val">7</div><div class="role-metric-lbl">Охваченных отраслей</div></div>
+    <div class="role-metric"><div class="role-metric-val">C-уровень</div><div class="role-metric-lbl">Уровень покупателей</div></div>
+    <div class="role-metric"><div class="role-metric-val">Много</div><div class="role-metric-lbl">сторонние сделки</div></div>
+    <div class="role-metric"><div class="role-metric-val">У1</div><div class="role-metric-lbl">Анализ официально процитирован</div></div>
+  </div>
+
+  <h3 class="section-h">Обязанности</h3>
+  <ul class="bullets">
+    <li>Самостоятельно формировал и вёл годовую воронку EUR 5M+ из 40+ новых бизнес-возможностей через холодный аутрич, конференции и рекомендации — без входящих запросов и маркетинговой поддержки</li>
+    <li>Вёл полный цикл продаж: от холодного аутрича и квалификации через многосторонние переговоры, разработку коммерческого предложения, ROI-моделирование, переговоры и закрытие сделок EUR 500K–2M</li>
+    <li>Проводил структурированные встречи с топ-менеджерами и старшими ЛПР для понимания инвестиционных целей, толерантности к риску и коммерческих ограничений, а затем строил предложения, отвечающие каждому запросу</li>
+    <li>Вёл CRM-записи по всем активным возможностям, отслеживал этапы сделок и следующие шаги, предоставлял регулярные прогнозы воронки и отчёты о выигрышах/проигрышах руководству</li>
+    <li>Координировал межфункциональные вклады юридического, финансового и инженерного подразделений для согласования коммерческих допущений, готовности предложений и сроков в период активных сделок</li>
+    <li>Разрабатывал финансовые модели (ценообразование, затраты, ROI, сценарный анализ) для поддержки управленческих решений и усиления коммерческих предложений</li>
+  </ul>
+
+  <h3 class="section-h mt12">Ключевые достижения</h3>
+  <ul class="bullets">
+    <li><strong>Воронка EUR 5M+ выстроена с нуля:</strong> Самостоятельно сформировал и вёл годовую книгу новых сделок EUR 5M+ через чистый аутрич — холодные звонки, целевые email-последовательности и конференционный нетворкинг — без входящей воронки и маркетинговой команды.</li>
+    <li><strong>Полнoцикловые сделки EUR 500K–2M:</strong> Вёл 40+ сложных многосторонних возможностей от начала до конца: проводил переговоры, строил bespoke-коммерческие предложения и ROI-модели, вёл переговоры со старшими контрагентами в строительстве, инфраструктуре, ВИЭ и логистике.</li>
+    <li><strong>Анализ жилищного спроса (официально процитирован):</strong> Построил многогородскую модель жилищного спроса, интегрировав 8 переменных по трём городам со сценариями наилучшего/ожидаемого/наихудшего исходов. Анализ был процитирован в официальном рекомендательном письме директора как помогший руководству избежать значительных потерь путём перенаправления капитала из высокорискованных проектов.</li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 05 AMAZON -->
+<div class="page page-break">
+  <div class="section-label">Часть II · Что я сделал</div>
+  <div id="s05" class="chapter-header">
+    <div class="chapter-eyebrow">Глава 05 · Ранняя карьера</div>
+    <div class="chapter-title">Менеджер по операционной деятельности</div>
+    <div class="chapter-meta">Amazon (фулфилмент-центр MGE1)<span>·</span>Брейзлтон, Джорджия, США<span>·</span>Январь 2017 – Сентябрь 2018</div>
+  </div>
+
+  <p>Amazon MGE1 в Брейзлтоне, Джорджия — один из крупных фулфилмент-центров компании площадью 55 000 кв. м, с 12-часовыми сменами и зоной исходящего подбора, которая должна была поглощать примерно вдвое больший стандартного объём в Prime Day и в пиковый Q4. Я руководил этой зоной, управляя 100+ сотрудниками и 5 помощниками-операторами, с прямой ответственностью за пропускную способность, стоимость на единицу и безопасность.</p>
+
+  <div class="role-metrics">
+    <div class="role-metric"><div class="role-metric-val">100+</div><div class="role-metric-lbl">Сотрудников под руководством</div></div>
+    <div class="role-metric"><div class="role-metric-val">5</div><div class="role-metric-lbl">Помощников-операторов</div></div>
+    <div class="role-metric"><div class="role-metric-val">+15–18%</div><div class="role-metric-lbl">Рост пропускной способности</div></div>
+    <div class="role-metric"><div class="role-metric-val">−10–12%</div><div class="role-metric-lbl">Стоимость на единицу</div></div>
+    <div class="role-metric"><div class="role-metric-val">55 000 кв.м</div><div class="role-metric-lbl">Площадь объекта</div></div>
+    <div class="role-metric"><div class="role-metric-val">80%</div><div class="role-metric-lbl">Доля повышений ПО</div></div>
+  </div>
+
+  <h3 class="section-h">Ключевые достижения</h3>
+  <ul class="bullets">
+    <li><strong>Перестройка зон (+15–18% пропускной способности):</strong> Зона исходящего подбора назначала сотрудников в зоны по наличию, а не по возможностям — самые быстрые и точные исполнители не всегда были в зонах с наибольшим объёмом. Я выгрузил индивидуальные данные о производительности каждого сотрудника со сканера (точность подбора, скорость, соблюдение перерывов, посещаемость) и составил профили. Перестройка зональных назначений на основе этих профилей дала рост пропускной способности на 15–18% и снижение стоимости на единицу на 10–12% — устойчиво в течение всего пикового сезона без дополнительного персонала или сверхурочных.</li>
+    <li><strong>Результаты в пиковый сезон:</strong> Изменения выдержали Prime Day и Q4, когда объём исходящего подбора приблизительно удвоился. Без инцидентов безопасности. Прирост пропускной способности сохранялся под давлением, а не был разовым результатом — перестройка была структурной.</li>
+    <li><strong>Развитие помощников-операторов (80% доля повышений):</strong> У меня было 5 помощников-операторов, управлявших площадкой между мной и 100+ сотрудниками. Вместо того чтобы использовать их лишь для покрытия смен, я давал каждому возрастающую ответственность: участие в планировании смен, участие в анализе KPI, дата-ориентированные коучинговые разговоры о собственных показателях. Я отстаивал каждого из них внутри компании. Четверо из пяти были повышены в ходе или после моей работы в MGE1 — результат 20 месяцев последовательных инвестиций, а не одной аттестации.</li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 06 BRIDGESTONE -->
+<div class="page page-break">
+  <div class="section-label">Часть II · Что я сделал</div>
+  <div id="s06" class="chapter-header">
+    <div class="chapter-eyebrow">Глава 06 · Коммерческое лидерство и продажи</div>
+    <div class="chapter-title">Менеджер по продажам — розничные операции</div>
+    <div class="chapter-meta">Bridgestone Americas (Tires Plus / Firestone)<span>·</span>Юго-западная Атланта, Джорджия, США<span>·</span>Август 2014 – Январь 2017</div>
+  </div>
+
+  <p>Bridgestone Retail Operations (BRO) управляет национальной сетью фирменных автосервисных центров, включая Tires Plus и Firestone Complete Auto Care. Я нёс ответственность за годовой план $5,8 млн на 4-магазинном портфеле на юго-западе Атланты, с полной P&L-ответственностью, без выделенной команды продаж и без входящих запросов — каждые клиентские отношения и каждый доллар флотской выручки были выстроены с нуля.</p>
+
+  <div class="role-metrics">
+    <div class="role-metric"><div class="role-metric-val">$5.8M</div><div class="role-metric-lbl">Годовой план</div></div>
+    <div class="role-metric"><div class="role-metric-val">4</div><div class="role-metric-lbl">Локации (3TP + 1FC)</div></div>
+    <div class="role-metric"><div class="role-metric-val">15–18%</div><div class="role-metric-lbl">Рост выручки г/г</div></div>
+    <div class="role-metric"><div class="role-metric-val">~$870K–1M</div><div class="role-metric-lbl">Прирост выручки</div></div>
+    <div class="role-metric"><div class="role-metric-val">+20%</div><div class="role-metric-lbl">Улучшение удержания</div></div>
+    <div class="role-metric"><div class="role-metric-val">B2B</div><div class="role-metric-lbl">Флот + B2C каналы</div></div>
+    <div class="role-metric"><div class="role-metric-val">С нуля</div><div class="role-metric-lbl">Портфель с нуля</div></div>
+    <div class="role-metric"><div class="role-metric-val">ЮЗ АТЛАНТА</div><div class="role-metric-lbl">Территория</div></div>
+  </div>
+
+  <h3 class="section-h">Ключевые достижения</h3>
+  <ul class="bullets">
+    <li><strong>Выполнение плана ($5,8M, +15–18% г/г):</strong> Нёс полную ответственность за выручку 4-магазинного портфеля, обеспечив рост на 15–18% во втором году и прирост около $870K–$1M за счёт одновременного использования нескольких рычагов: расширения сервисного ассортимента, пакетных акций и привлечения новых клиентов через локальный маркетинг.</li>
+    <li><strong>B2B-флотской портфель с нуля:</strong> Привлёк и развил книгу флотских корпоративных клиентов через холодный аутрич и рекомендации, нацелившись на местных операторов автопарков и коммерческих клиентов. Вёл полный цикл от первого контакта до текущего управления счётом и допродаж; Enterprise Auto Rental стал ключевым клиентом.</li>
+    <li><strong>Удержание клиентов (+20%):</strong> Улучшил удержание по всему портфелю, активно работая с клиентами в зоне риска, повышая показатели допродаж и улучшая качество сервиса через обучение персонала — с той же воронковой дисциплиной, что и для новых продаж.</li>
+    <li><strong>Расширение сервисного ассортимента:</strong> В начале работы ограниченный сервис сдерживал выручку: мы не могли предложить весь спектр работ, которые хотели клиенты. Я нанял квалифицированных механиков, открыв новые сервисные линии, что одновременно увеличило средний чек и снизило количество клиентов, уходящих к конкурентам. Это было структурным изменением, сделавшим возможным рост выручки во втором году.</li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 09 КЛЮЧЕВЫЕ ПРОЕКТЫ -->
+<div class="page page-break">
+  <div class="section-label">Часть II · Что я сделал</div>
+  <div id="s09" class="navy-bar"><h2><span class="ch-num">09</span>Ключевые проекты</h2></div>
+  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:12pt;">Четыре проекта, лучше всего отражающие, как я мыслю, анализирую и добиваюсь результатов.</div>
+
+  <div class="project-card">
+    <div class="project-title">Прогнозирование жилищного спроса в период COVID-19</div>
+    <span class="project-tag">Astana Stroi Invest</span>
+    <span class="project-tag">2020–2021</span>
+    <span class="project-tag gold">УРОВЕНЬ 1 — Официально подтверждено</span>
+    <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Контекст:</strong> COVID-19 нарушил работу рынков жилья по всему Казахстану. DAL Group вела активные строительные проекты в трёх городах и нуждалась в быстром понимании того, какие рынки сохранят спрос, а какие ослабнут. Руководству нужны были доказательства, а не мнения.</p>
+    <p style="font-size:9pt;"><strong>Подход:</strong> Интегрировал 8 переменных (тенденции доходов домохозяйств, уровень безработицы, динамика ипотечных ставок, региональный рост населения, исторические цены на квартиры, данные о разрешениях на строительство, исторические объёмы продаж жилья, жёсткость ограничений по регионам) по Нур-Султану, Алматы и Атырау. Построил оптимистичный, ожидаемый и пессимистичный сценарии спроса для каждого города.</p>
+    <p style="font-size:9pt;"><strong>Рекомендация:</strong> Отложить проекты на рынках с прогнозируемым ослаблением спроса; продолжить на устойчивых рынках; скорректировать продуктовый микс в сторону доступного/среднего ценового сегмента.</p>
+    <div class="project-impact">Результат: официально процитирован директором/основателем Адильбеком Б. Тулекиным (Astana Stroi Invest) как «помогший нам в значительной мере спрогнозировать состояние рынка жилья в городе и других регионах страны и избежать значительных потерь».</div>
+  </div>
+
+  <div class="project-card">
+    <div class="project-title">Оптимизация зон и рост пропускной способности — Amazon MGE1</div>
+    <span class="project-tag">Amazon</span>
+    <span class="project-tag">2017–2018</span>
+    <span class="project-tag gold">УРОВЕНЬ 2 — Обоснованная оценка</span>
+    <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Контекст:</strong> Зона исходящего подбора в MGE1 не выполняла целевые показатели пропускной способности. Сотрудники назначались в зоны по наличию, а не по возможностям; зоны с наибольшим объёмом не всегда обслуживались самыми быстрыми исполнителями.</p>
+    <p style="font-size:9pt;"><strong>Подход:</strong> Подключился к индивидуальным данным о производительности со сканера каждого сотрудника (точность подбора, скорость хода/езды, соблюдение перерывов, посещаемость, стаж) для всех 100+ сотрудников. Построил профили производительности. Перестроил зональные назначения, направив самых быстрых и точных исполнителей в зоны с наибольшим объёмом.</p>
+    <div class="project-impact">Результат: +15–18% пропускной способности, −10–12% стоимости на единицу, сохранились в пиковый сезон. Решение выдержало Prime Day и подъём Q4 (прибл. 2× стандартного объёма).</div>
+  </div>
+
+  <div class="project-card">
+    <div class="project-title">Позиционирование Net Zero для Hapag-Lloyd — Консалтинговый проект HSBA</div>
+    <span class="project-tag">HSBA Гамбург</span>
+    <span class="project-tag">2023–2024</span>
+    <span class="project-tag gold">УРОВЕНЬ 3 — Качественное</span>
+    <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Контекст:</strong> Часть прикладной консалтинговой программы HSBA — реальный клиентский проект с Hapag-Lloyd, одной из крупнейших в мире контейнерных судоходных компаний, по коммерческому позиционированию их пути к Net Zero декарбонизации. Судоходная отрасль испытывает нарастающее давление от грузовых клиентов, регуляторов и инвесторов с требованием продемонстрировать достоверные климатические обязательства; вопрос состоял в том, как Hapag-Lloyd может дифференцировать своё позиционирование относительно конкурентов с аналогичными заявлениями.</p>
+    <p style="font-size:9pt;"><strong>Вклад:</strong> Конкурентный анализ обязательств по декарбонизации и заявлений о «зелёном судоходстве» ведущих перевозчиков (Maersk, MSC, CMA CGM и других); выявление, где подход Hapag-Lloyd действительно дифференцирован, а где обязательства унифицированы по рынку. Участие в картировании стейкхолдеров и финальных рекомендациях по стратегическому позиционированию для клиента.</p>
+    <div class="project-impact">Результат передан реальному коммерческому клиенту в рамках прикладной консалтинговой программы HSBA. Параллельно с ролью в Astana Stroi Invest.</div>
+  </div>
+
+  <div class="project-card">
+    <div class="project-title">Руководитель по устойчивому развитию — PRME, StePs и День инноваций Nordzucker</div>
+    <span class="project-tag">HSBA Гамбург</span>
+    <span class="project-tag">Сен 2023 – Окт 2024</span>
+    <span class="project-tag gold">УРОВЕНЬ 3 — Качественное</span>
+    <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Контекст:</strong> В трёх пересекающихся консалтинговых и устойчивостных проектах HSBA я выступал в роли руководителя по планированию, координации и взаимодействию с клиентом — в отличие от проекта Hapag-Lloyd, где роль была вспомогательной.</p>
+    <p style="font-size:9pt;"><strong>Отчётность PRME:</strong> Руководил разработкой отчёта HSBA PRME (Принципы ответственного менеджмент-образования) — официального отчётного документа для Глобального договора ООН. Управлял планированием реализации, координацией вкладов стейкхолдеров и передачей проекта для обеспечения преемственности.</p>
+    <p style="font-size:9pt;"><strong>StePs Stewardship:</strong> Руководил подготовкой к запуску инициативы StePs в области устойчивого развития HSBA, координируя работу с партнёрами, разработку контента и логистику запуска.</p>
+    <p style="font-size:9pt;"><strong>День инноваций Nordzucker:</strong> Разработал и провёл полнодневный воркшоп «Устойчивые инновации» для Nordzucker — крупного европейского производителя сахара. Согласовал задание с клиентом, выстроил структуру воркшопа и руководство по фасилитации, провёл день и представил результаты команде Nordzucker.</p>
+    <div class="project-impact">Три живых проекта — все с реальными институциональными или коммерческими клиентами. В каждом выступал в роли ответственного руководителя, а не участника более широкой команды.</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 10 ЛИДЕРСТВО -->
+<div class="page page-break">
+  <div class="section-label">Часть II · Что я сделал</div>
+  <div id="s10" class="navy-bar"><h2><span class="ch-num">10</span>Философия лидерства</h2></div>
+
+  <p>Мой подход к лидерству основан на трёх принципах: дать людям понимание того, почему их работа важна; использовать данные для честных разговоров; развивать людей рядом с собой до того, как это понадобится для подтверждения вашей эффективности.</p>
+
+  <h3 class="section-h">Доказательства Amazon</h3>
+  <p>В Amazon у меня было 5 помощников-операторов — промежуточный уровень надзора между мной и 100+ напольными сотрудниками. Моя задача состояла не только в выполнении сегодняшних показателей пропускной способности, но и в формировании команды, способной выполнять завтрашние. Я давал каждому помощнику возрастающую ответственность: участие в планировании смен, участие в анализе KPI, дата-ориентированные коучинговые разговоры. Я отстаивал их продвижение внутри компании. Четверо из пяти были повышены — 80% внутреннего продвижения, что, на мой взгляд, отражает последовательность подхода к развитию, а не единственный жест.</p>
+
+  <p>Проект перестройки зон также иллюстрирует важный аспект моего лидерства: я использовал данные сканера для фактических разговоров с сотрудниками об эффективности — не как карательный инструмент, а как механизм коучинга. Знание о том, что точность подбора у кого-то значительно выше утром, чем днём, или что он лучше работает в зонах с меньшей плотностью, позволяло назначить его на работу, наиболее подходящую для него. Сотрудники положительно реагировали на размещение в ролях, где могли добиться успеха.</p>
+
+  <h3 class="section-h mt12">Академическое подтверждение</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10pt;margin:8pt 0;">
+    <div style="background:var(--light);padding:10pt 12pt;border-left:3pt solid var(--gold);">
+      <div style="font-size:8pt;font-weight:700;color:var(--navy);margin-bottom:4pt;">Проф. д-р Макс Йонс (HSBA)</div>
+      <div style="font-size:9pt;font-style:italic;color:var(--body);line-height:1.6;">"Алибек был важен для того, чтобы группа амбициозных студентов магистратуры держалась вместе в стремлении к общим достижениям. Я наблюдал несколько случаев, когда он направлял однокурсников, которым не удавалось полностью следовать учебной программе."</div>
+    </div>
+    <div style="background:var(--light);padding:10pt 12pt;border-left:3pt solid var(--gold);">
+      <div style="font-size:8pt;font-weight:700;color:var(--navy);margin-bottom:4pt;">Проф. д-р Гётц Греве (HSBA)</div>
+      <div style="font-size:9pt;font-style:italic;color:var(--body);line-height:1.6;">"Он — коллаборативный лидер, способный выравнивать членов команды, разрешать разногласия и сохранять сосредоточенность под давлением. Он внимательно слушает, но принимает решения решительно."</div>
+    </div>
+  </div>
+
+  <h3 class="section-h mt12">Как выглядит хорошее лидерство для меня</h3>
+  <ul class="bullets">
+    <li><strong>Данные создают справедливость.</strong> Когда разговоры об эффективности основаны на фактах (данные сканера, показатели выручки, процент выполнения), их легче вести и легче воспринимать. Я использую данные не для контроля людей, а для помощи им в улучшении.</li>
+    <li><strong>Развитие — долгосрочная игра.</strong> Четыре повышения помощников-операторов произошли не в одночасье. Это стало результатом последовательных инвестиций в развитие каждого на протяжении всего времени работы в Amazon.</li>
+    <li><strong>Консенсус ускоряет действие.</strong> В кросс-функциональных средах (DAL Group) быстрое движение требует, чтобы все стороны доверяли допущениям. Я вкладываю время заранее в согласование всех вокруг общего набора фактов, что делает реализацию быстрее.</li>
+    <li><strong>Спокойствие под давлением создаёт стабильность.</strong> Проф. д-р Йонс отметил мой «спокойный, убедительный стиль коммуникации» и способность «подходить к сложным ситуациям с подготовленностью и самообладанием». Это качество, которое я культивировал намеренно, особенно в средах с высокой неопределённостью.</li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 11 РЕКОМЕНДАЦИИ -->
+<div class="page page-break">
+  <div class="section-label">Часть III · Что говорят другие</div>
+  <div id="s11" class="navy-bar"><h2><span class="ch-num">11</span>Рекомендательные письма</h2></div>
+  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:14pt;">Четыре письма от профессоров и руководителей отрасли. Оригиналы — в приложении.</div>
+
+  <!-- Johns -->
+  <div class="rec-card">
+    <div class="rec-header">
+      <div>
+        <div class="rec-name">Проф. д-р Макс Йонс</div>
+        <div class="rec-title">Вице-президент по обучению и дидактике · Академический руководитель программы MSc</div>
+        <div class="rec-org">HSBA Hamburg School of Business Administration</div>
+      </div>
+      <div class="rec-date">15 октября 2025</div>
+    </div>
+    <div class="rec-body">
+      <div class="rec-quote">"Алибек сочетает аналитическую ясность с сильным межличностным суждением и профессионализмом. Я уверен, что он привнесёт зрелость, усердие и взвешенность решений в любую организацию."</div>
+      <div class="rec-quote">"Его вклад в дискуссии в классе и проектную работу отражал как стратегическое мышление, так и способность выстраивать консенсус среди разнообразных точек зрения."</div>
+      <p>Профессор Йонс преподавал и наблюдал меня на протяжении трёх лет программы MSc в качестве академического руководителя. Он выделил мой «структурированный подход, профессионализм и спокойный, убедительный стиль коммуникации» как качества, особенно подходящие для переговоров, работы с клиентами и кросс-функционального взаимодействия.</p>
+    </div>
+  </div>
+
+  <!-- Otto -->
+  <div class="rec-card">
+    <div class="rec-header">
+      <div>
+        <div class="rec-name">Проф. д-р Алькис Х. Отто</div>
+        <div class="rec-title">Профессор экономики · Научный руководитель диссертации</div>
+        <div class="rec-org">HSBA Hamburg School of Business Administration</div>
+      </div>
+      <div class="rec-date">24 октября 2025</div>
+    </div>
+    <div class="rec-body">
+      <div class="rec-quote">"Я уверен, что г-н Нурмагамбетов преуспеет на любой аналитической должности или в сфере развития бизнеса, требующей стратегического мышления, аналитики на основе данных и дисциплинированного исполнения."</div>
+      <div class="rec-quote">"Его исследование сочетало экономическую теорию с эмпирическим анализом, применяя многочисленные сложные количественные методы к сложной среде цифрового рынка. Он продемонстрировал настойчивость, точность и способность переводить абстрактную экономическую теорию в практические бизнес-импликации."</div>
+      <p>Проф. д-р Отто руководил моей магистерской диссертацией и преподавал у меня цифровую экономику. Он отметил мой «высокий уровень приверженности, амбиций и интеллектуальной дисциплины» и «профессионализм, честность и надёжность» в период научного руководства.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page page-break">
+  <div class="section-label">Часть III · Что говорят другие — Продолжение</div>
+  <div style="margin-bottom:12pt;"></div>
+
+  <!-- Greve -->
+  <div class="rec-card">
+    <div class="rec-header">
+      <div>
+        <div class="rec-name">Проф. д-р Гётц Греве</div>
+        <div class="rec-title">Профессор маркетинга и продаж</div>
+        <div class="rec-org">HSBA Hamburg School of Business Administration</div>
+      </div>
+      <div class="rec-date">9 октября 2025</div>
+    </div>
+    <div class="rec-body">
+      <div class="rec-quote">"Он сочетает интеллектуальное любопытство с дисциплиной, оспаривает допущения, верифицирует результаты и ставит ясность и точность во главу угла. Прежде всего он сохраняет ориентацию на бизнес, последовательно связывая свой анализ с вопросами ценности, роста и реализации."</div>
+      <div class="rec-quote">"Г-н Нурмагамбетов продемонстрировал сильные аналитические способности, коммерческое понимание и чёткое владение ключевыми темами: инновационная стратегия, рыночная диффузия, прогнозирование и ценообразование."</div>
+      <p>Проф. д-р Греве преподавал у меня курс «Управление инновациями» и написал это письмо в поддержку моей коммерческой карьеры. Он особо выделил меня как «коллаборативного лидера, способного выравнивать членов команды, разрешать разногласия и сохранять сосредоточенность под давлением».</p>
+    </div>
+  </div>
+
+  <!-- Astana Stroi -->
+  <div class="rec-card">
+    <div class="rec-header">
+      <div>
+        <div class="rec-name">Адильбек Б. Тулекин</div>
+        <div class="rec-title">Директор / Основатель</div>
+        <div class="rec-org">ТОО «Astana Stroi Invest 2030» (Нур-Султан, Казахстан)</div>
+      </div>
+      <div class="rec-date">19 июля 2022</div>
+    </div>
+    <div class="rec-body">
+      <div class="rec-quote">"Его исследование динамики индивидуальных доходов и влияния карантинных мер COVID-19 в Нур-Султане помогло нам в значительной мере спрогнозировать состояние рынка жилья в городе и в других регионах страны и избежать значительных потерь."</div>
+      <div class="rec-quote">"Обучение, которое он провёл для нашего отдела продаж с целью повышения удовлетворённости клиентов и налаживания коммуникации с перспективными и текущими клиентами, привело к значительному преимуществу над конкурентами на высококонкурентном строительном рынке Нур-Султана и Алматы."</div>
+      <p>Директор Тулекин написал это письмо, когда я подавал документы на программу MSc HSBA. Оно непосредственно подтверждает достижение в области анализа жилищного спроса (верификация Уровня 1), подтверждая, что работа использовалась в реальных управленческих решениях и способствовала коммерческим результатам на конкурентном строительном рынке Казахстана.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 12 ОБРАЗОВАНИЕ -->
+<div class="page page-break">
+  <div class="section-label">Часть IV · Образование и компетенции</div>
+  <div id="s12" class="navy-bar"><h2><span class="ch-num">12</span>Образование</h2></div>
+
+  <table class="edu-table">
+    <tr>
+      <th>Степень</th><th>Учебное заведение</th><th>Год</th><th>Место</th><th>Специальность</th>
+    </tr>
+    <tr>
+      <td><strong>Магистр наук</strong></td>
+      <td>HSBA Hamburg School of Business Administration</td>
+      <td><strong>2025</strong></td>
+      <td>Гамбург, Германия</td>
+      <td>Развитие бизнеса (сейчас: Управление инновациями)</td>
+    </tr>
+    <tr>
+      <td><strong>Бакалавр делового администрирования</strong></td>
+      <td>Университет Кеннесо · Колледж бизнеса Коулз</td>
+      <td><strong>2016</strong></td>
+      <td>Кеннесо, Джорджия, США</td>
+      <td>Экономика</td>
+    </tr>
+    <tr>
+      <td><strong>Ассоциированная степень</strong></td>
+      <td>Университет штата Джорджия, Периметр-колледж</td>
+      <td><strong>2013</strong></td>
+      <td>Атланта, Джорджия, США</td>
+      <td>Бизнес-администрирование</td>
+    </tr>
+  </table>
+
+  <h3 class="section-h mt16">HSBA Гамбург — Основные аспекты MSc</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8pt;margin-top:8pt;">
+    <div>
+      <ul class="bullets">
+        <li>Программа двойного обучения с частичной занятостью, 3 года</li>
+        <li>Окончание 31 июля 2025 г. (сертификат выдан)</li>
+        <li>Диссертация: оценка 2.0 (хорошо), двойное рецензирование</li>
+        <li>Научный руководитель: проф. д-р Алькис Х. Отто (экономика)</li>
+        <li>Руководитель программы: проф. д-р Макс Йонс</li>
+      </ul>
+    </div>
+    <div>
+      <ul class="bullets">
+        <li>Прикладные консалтинговые проекты (Nordzucker, PRME, StePs)</li>
+        <li>Проект стратегического позиционирования Net Zero для Hapag-Lloyd</li>
+        <li>Цифровая экономика · Управление инновациями · Маркетинг</li>
+        <li>3 академических рекомендательных письма</li>
+        <li>HSBA сотрудничает с 300+ гамбургскими компаниями</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="section-h mt16">Университет Кеннесо — Основные аспекты BBA</h3>
+  <ul class="bullets">
+    <li>Колледж бизнеса Коулз — аккредитованная бизнес-школа в составе Университетской системы Джорджии</li>
+    <li>Степень присвоена 10 мая 2016 года, подписана президентом и проректором</li>
+    <li>Специальность: экономика, с базой в микроэкономике, макроэкономике, эконометрике и финансовом анализе</li>
+    <li>Параллельно с началом карьеры в Bridgestone — непосредственное применение академической теории в коммерческой роли</li>
+  </ul>
+
+  <h3 class="section-h mt16">Сертификаты</h3>
+  <ul class="bullets">
+    <li>Финансовое прогнозирование с помощью аналитики (Essential Training)</li>
+    <li>Excel: экономический анализ и аналитика данных</li>
+    <li>Power BI: интеграция ИИ и машинного обучения</li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 13 ДИССЕРТАЦИЯ -->
+<div class="page page-break">
+  <div class="section-label">Часть IV · Образование и компетенции</div>
+  <div id="s13" class="navy-bar"><h2><span class="ch-num">13</span>Магистерская диссертация</h2></div>
+
+  <div style="background:var(--light);border:0.5pt solid var(--border);padding:14pt 16pt;margin-bottom:14pt;">
+    <div style="font-family:var(--serif);font-size:14pt;font-weight:600;color:var(--navy);line-height:1.4;margin-bottom:8pt;">«Оценка влияния ценовых вариаций на вовлечённость и привлечение пользователей в маркетплейсе Steam — исследование стратегической динамики ценообразования на платформах цифровых игр»</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8pt;margin-top:10pt;">
+      <div>
+        <div style="font-size:7pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--grey);">Итоговая оценка</div>
+        <div style="font-family:var(--serif);font-size:20pt;font-weight:700;color:var(--navy);margin-top:2pt;">2.0</div>
+        <div style="font-size:8pt;color:var(--muted);">Хорошо — двойное рецензирование</div>
+      </div>
+      <div>
+        <div style="font-size:7pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--grey);">Научный руководитель (1-й рецензент)</div>
+        <div style="font-size:9.5pt;font-weight:600;color:var(--navy);margin-top:4pt;">Проф. д-р Алькис Х. Отто</div>
+        <div style="font-size:8pt;color:var(--muted);">Профессор экономики, HSBA</div>
+      </div>
+      <div>
+        <div style="font-size:7pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--grey);">Дата защиты</div>
+        <div style="font-size:9.5pt;font-weight:600;color:var(--navy);margin-top:4pt;">Июнь 2025</div>
+        <div style="font-size:8pt;color:var(--muted);">Оценено 23 и 16 июня 2025</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-h">Краткое содержание исследования</h3>
+  <p>Диссертация исследует стратегии ценообразования в Steam (доминирующем ПК-маркетплейсе Valve) и их влияние на выручку платформы, вовлечённость пользователей и привлечение игроков. Центральный исследовательский вопрос: как ценовые вариации (скидки, региональное ценообразование, бандлинг) влияют на поведение пользователей на двусторонней цифровой платформе и какие стратегические импликации для ценообразования можно извлечь для издателей?</p>
+
+  <h3 class="section-h mt12">Методология</h3>
+  <ul class="bullets">
+    <li><strong>Датасет:</strong> 80 000+ записей по играм Steam, охватывающих цены, оценки, расчётные продажи и историю продаж с расширением временными рядами</li>
+    <li><strong>Эконометрические методы:</strong> OLS-регрессия, SARIMA-моделирование временных рядов, панельная регрессия, оценка ценовой эластичности</li>
+    <li><strong>Прокси-переменные:</strong> Reviews.Total как прокси привлечения, Revenue.Estimated как прокси выручки, верифицированы по доступным ориентирам</li>
+    <li><strong>Анализ регионального ценообразования:</strong> Ценовая дискриминация третьей степени на географических рынках с интерпретацией эластичности по регионам</li>
+    <li><strong>Анализ стратегии бандлинга:</strong> Распределение размеров бандлов, моделирование эффективности скидок, рамки ценовой дискриминации второй степени</li>
+  </ul>
+
+  <h3 class="section-h mt12">Ключевые выводы</h3>
+  <ul class="bullets">
+    <li>Частота скидок существенно влияет на краткосрочное привлечение пользователей, но создаёт эффект привыкания: пользователи откладывают покупки в ожидании будущих распродаж</li>
+    <li>Ценовая эластичность существенно варьируется по жанру игры: стратегии/RPG демонстрируют неэластичный спрос; казуальные/инди-игры высокоэластичны</li>
+    <li>Региональная ценовая дискриминация (например, более низкие цены в Восточной Европе / СНГ) генерирует значимый прирост привлечения при минимальной каннибализации премиального рынка</li>
+    <li>Размер бандла имеет нелинейную связь с вовлечённостью: большие бандлы снижают вовлечённость на заголовок, но увеличивают общее время на платформе</li>
+    <li>SARIMA-моделирование выявило циклическую сезонность в поведении при покупках, совпадающую с общеплатформенными распродажами (летняя, зимняя)</li>
+  </ul>
+
+  <h3 class="section-h mt12">Оценка рецензентов</h3>
+  <p style="font-size:8.5pt;color:var(--muted);">Второй рецензент Николаус Эммер отметил, что «баланс между теоретическим обсуждением и анализом данных очень хорош» и что «анализ результатов демонстрирует высокую тщательность и проверяет достоверность исследования». Первый рецензент проф. д-р Отто охарактеризовал работу как «амбициозную и методологически сложную», признав «множество интересных количественных анализов».</p>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 14 МАТРИЦА НАВЫКОВ -->
+<div class="page page-break">
+  <div class="section-label">Часть IV · Образование и компетенции</div>
+  <div id="s14" class="navy-bar"><h2><span class="ch-num">14</span>Матрица навыков</h2></div>
+
+  <h3 class="section-h">Языки</h3>
+  <div class="star-grid" style="margin-bottom:12pt;">
+    <div class="star-row">
+      <span class="star-label"><strong>Английский</strong></span>
+      <span class="stars">●●●●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Носитель / Билингв</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Русский</strong></span>
+      <span class="stars">●●●●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Носитель / Билингв</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Немецкий</span>
+      <span class="stars">●●●</span><span class="stars-empty" style="color:var(--border);">●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">B1–B2 Рабочий</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Казахский</span>
+      <span class="stars">●●</span><span class="stars-empty" style="color:var(--border);">●●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Базовый</span>
+    </div>
+  </div>
+
+  <h3 class="section-h">Инструменты продаж и CRM</h3>
+  <div class="star-grid" style="margin-bottom:12pt;">
+    <div class="star-row">
+      <span class="star-label"><strong>HubSpot CRM</strong></span>
+      <span class="stars">●●●●</span><span style="color:var(--border);">●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Управление воронкой, последовательности, отслеживание сделок</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Salesforce</strong></span>
+      <span class="stars">●●●●</span><span style="color:var(--border);">●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Управление клиентами, отслеживание возможностей, отчётность</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Apollo.io</strong></span>
+      <span class="stars">●●●●</span><span style="color:var(--border);">●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Аутрич, холодные email-последовательности, обогащение данных</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>LinkedIn Sales Navigator</strong></span>
+      <span class="stars">●●●●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Лидогенерация, картирование клиентов, ICP-проспектинг</span>
+    </div>
+  </div>
+
+  <h3 class="section-h">Аналитические и коммерческие инструменты</h3>
+  <div class="star-grid" style="margin-bottom:12pt;">
+    <div class="star-row">
+      <span class="star-label"><strong>Microsoft Excel</strong></span>
+      <span class="stars">●●●●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Продвинутый: моделирование, прогнозирование, сценарный анализ</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Финансовое моделирование</strong></span>
+      <span class="stars">●●●●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Ценообразование, ROI, затраты/выгоды, прогнозирование спроса</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Маркетинговые исследования</strong></span>
+      <span class="stars">●●●●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Отраслевой, конкурентный, анализ спроса/предложения</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Power BI</span>
+      <span class="stars">●●●●</span><span style="color:var(--border);">●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Дашборды, отслеживание KPI, операционная отчётность</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Python / SQL</span>
+      <span class="stars">●●●</span><span style="color:var(--border);">●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Рабочий уровень: манипуляции с данными, анализ диссертации</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Статистические методы</span>
+      <span class="stars">●●●●</span><span style="color:var(--border);">●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Регрессия, SARIMA, эластичность (диссертация MSc)</span>
+    </div>
+  </div>
+
+  <h3 class="section-h">Ключевые компетенции</h3>
+  <div class="star-grid">
+    <div class="star-row">
+      <span class="star-label"><strong>Полный цикл B2B-продаж</strong></span>
+      <span class="stars">●●●●●</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Привлечение новых клиентов</strong></span>
+      <span class="stars">●●●●●</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Управление ключевыми клиентами</strong></span>
+      <span class="stars">●●●●●</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Генерация исходящей воронки</strong></span>
+      <span class="stars">●●●●●</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label"><strong>Управление стейкхолдерами</strong></span>
+      <span class="stars">●●●●●</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Прогнозирование воронки</span>
+      <span class="stars">●●●●</span><span style="color:var(--border);">●</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Написание коммерческих предложений</span>
+      <span class="stars">●●●●●</span>
+    </div>
+    <div class="star-row">
+      <span class="star-label">Межкультурная коммуникация</span>
+      <span class="stars">●●●●●</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 15 БИБЛИОТЕКА ДОСТИЖЕНИЙ -->
+<div class="page page-break">
+  <div class="section-label">Часть V · Библиотека доказательств</div>
+  <div id="s15" class="navy-bar"><h2><span class="ch-num">15</span>Библиотека достижений — Сводка</h2></div>
+  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:8pt;">34 достижения в 5 ролях. <span class="tier-1">У1</span> = Подтверждено &nbsp; <span class="tier-2">У2</span> = Обоснованная оценка &nbsp; <span class="tier-3">У3</span> = Качественное</div>
+
+  <table class="ach-table">
+    <tr>
+      <th width="8%">ID</th><th width="14%">Роль</th><th width="25%">Компетенция</th><th width="40%">Достижение</th><th width="7%">Уровень</th><th width="6%">CV</th>
+    </tr>
+    <tr><td>A001</td><td>Amazon</td><td>Операционное совершенство</td><td>Рост пропускной способности на 15–18% через перестройку зон на основе данных сканера</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>A002</td><td>Amazon</td><td>Управление затратами</td><td>Снижение стоимости на единицу на 10–12% через оптимизацию распределения труда</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>A003</td><td>Amazon</td><td>Развитие талантов</td><td>Развил 5 помощников-операторов; 4 повышены (80% внутренних продвижений)</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>A004</td><td>Amazon</td><td>Управление персоналом</td><td>Руководил 100+ сотрудниками в 12-часовых сменах исходящего подбора</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>A005</td><td>Amazon</td><td>Аналитика / Данные</td><td>Построил индивидуальные профили эффективности из данных сканера для зональных решений</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>A006</td><td>Amazon</td><td>Управление пиком</td><td>Масштабирование до ~2× стандартного объёма в Prime Day / Q4 без инцидентов безопасности</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>B001</td><td>Bridgestone</td><td>Рост выручки</td><td>Портфель из 4 магазинов вырос на 15–18% г/г на 2-м году (~$870K–$1M прирост)</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>B002</td><td>Bridgestone</td><td>Удержание клиентов</td><td>Удержание улучшено на 20% через качество сервиса и управление клиентами</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>B003</td><td>Bridgestone</td><td>Расширение сервиса</td><td>Расширил сервисные возможности, наняв механиков — открыл новые направления выручки</td><td><span class="tier-3">У3</span></td><td>✓</td></tr>
+    <tr><td>B004</td><td>Bridgestone</td><td>Маркетинг / Спрос</td><td>Разработал и запустил пакетные сервисные акции и локальные мероприятия</td><td><span class="tier-3">У3</span></td><td>✓</td></tr>
+    <tr><td>B005</td><td>Bridgestone</td><td>Корпоративные клиенты</td><td>Управлял флотскими корпоративными клиентами (в т.ч. Enterprise Auto Rental) в 4 магазинах</td><td><span class="tier-3">У3</span></td><td>✓</td></tr>
+    <tr><td>D001</td><td>DAL Group</td><td>Прогнозирование спроса</td><td>Анализ жилищного спроса COVID (8 перем., 3 города) — официально процитирован, потери избегнуты</td><td><span class="tier-1">У1</span></td><td>✓</td></tr>
+    <tr><td>D002</td><td>DAL Group</td><td>Бизнес-кейсы</td><td>Участвовал в 40+ инвестиционных предложениях за 2+ года</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>D003</td><td>DAL Group</td><td>Стандартизация</td><td>Стандартизировал структуры предложений в 3–4 проектных командах</td><td><span class="tier-3">У3</span></td><td>✓</td></tr>
+    <tr><td>D004</td><td>DAL Group</td><td>Финансовое моделирование</td><td>Построил модели ценообразования/ROI для проектов €500K–€2M в 7 секторах</td><td><span class="tier-2">У2</span></td><td>✓</td></tr>
+    <tr><td>H001</td><td>HSBA</td><td>Исследования / Аналитика</td><td>Диссертация MSc — эконометрический анализ ценообразования Steam, 80 000+ записей, оценка 2.0</td><td><span class="tier-1">У1</span></td><td>✓</td></tr>
+    <tr><td>H002</td><td>HSBA</td><td>Консалтинговые проекты</td><td>Позиционирование Net Zero Hapag-Lloyd; День инноваций Nordzucker; отчётность PRME</td><td><span class="tier-3">У3</span></td><td>✓</td></tr>
+  </table>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 16 STAR-ИСТОРИИ -->
+<div class="page page-break">
+  <div class="section-label">Часть V · Библиотека доказательств</div>
+  <div id="s16" class="navy-bar"><h2><span class="ch-num">16</span>Библиотека STAR-историй</h2></div>
+  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:12pt;">5 историй для поведенческих интервью. Все Уровня 1 или 2. Используйте как есть или адаптируйте под конкретный вопрос.</div>
+
+  <div class="star-story">
+    <div class="star-story-title">16.1 — Оптимизация зон и рост пропускной способности (Amazon) · У2</div>
+    <table class="star-table">
+      <tr><td class="star-tag">СИТУАЦИЯ</td><td>Зона исходящего подбора Amazon MGE1 не выполняла целевые показатели пропускной способности. Сотрудники назначались в зоны по наличию, а не по индивидуальным профилям производительности; зоны с наибольшим объёмом не всегда обслуживались наиболее способными исполнителями.</td></tr>
+      <tr><td class="star-tag">ЗАДАЧА</td><td>Как менеджер по операционной деятельности я был ответственен за улучшение пропускной способности и снижение стоимости на единицу без увеличения численности персонала или сверхурочных расходов.</td></tr>
+      <tr><td class="star-tag">ДЕЙСТВИЯ</td><td>Я подключился к индивидуальным данным о производительности, зафиксированным сканером каждого сотрудника: точность подбора, скорость хода/езды, соблюдение перерывов, посещаемость и стаж. Построил профили производительности для всех 100+ сотрудников и перестроил зональные назначения, направив самых быстрых и точных исполнителей в зоны с наибольшим объёмом.</td></tr>
+      <tr><td class="star-tag">РЕЗУЛЬТАТ</td><td>Пропускная способность выросла на 15–18%, стоимость на единицу упала на 10–12% — измерено относительно базового уровня до изменений. Улучшение сохранялось в течение нескольких смен и выдержало операции Prime Day / Q4 в период пикового подъёма.</td></tr>
+    </table>
+  </div>
+
+  <div class="star-story">
+    <div class="star-story-title">16.2 — Прогнозирование жилищного спроса (Astana Stroi Invest) · У1 — Рекомендательное письмо</div>
+    <table class="star-table">
+      <tr><td class="star-tag">СИТУАЦИЯ</td><td>В период COVID-19 DAL Group вела активное строительство в трёх казахстанских городах. Руководству нужно было быстро понять, какие рынки сохранят спрос, а какие ослабнут. Экономическая картина менялась стремительно: рост безработицы, ужесточение ипотеки, различная жёсткость локдаунов по регионам.</td></tr>
+      <tr><td class="star-tag">ЗАДАЧА</td><td>Предоставить основанный на доказательствах прогноз спроса для реальных решений «идти/не идти» и распределения ресурсов. Не мнения. Данные.</td></tr>
+      <tr><td class="star-tag">ДЕЙСТВИЯ</td><td>Собрал данные по 8 переменным: доходы домохозяйств, безработица, ипотечные ставки, рост населения, цены на квартиры, строительные разрешения, исторические продажи, жёсткость ограничений. Сравнил Нур-Султан, Алматы и Атырау по трём сценариям спроса (оптимистичный/ожидаемый/пессимистичный). Рекомендовал отложить высокорискованные проекты; скорректировать микс в сторону доступного/среднего ценового сегмента.</td></tr>
+      <tr><td class="star-tag">РЕЗУЛЬТАТ</td><td>Руководство перераспределило ресурсы от высокорискованных объектов. Официально процитировано в рекомендательном письме директора/основателя Адильбека Б. Тулекина как помогшее «руководству избежать значительных потерь».</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="page page-break">
+  <div class="section-label">Часть V · Библиотека доказательств — STAR-истории (продолжение)</div>
+  <div style="margin-bottom:12pt;"></div>
+
+  <div class="star-story">
+    <div class="star-story-title">16.3 — Рост выручки в многомагазинном портфеле (Bridgestone) · У2</div>
+    <table class="star-table">
+      <tr><td class="star-tag">СИТУАЦИЯ</td><td>Я принял портфель из 4 магазинов Bridgestone (3 Tires Plus + 1 Firestone) на юго-западе Атланты с совокупной выручкой ~$5,8M. Результаты первого года были удовлетворительными, но не выдающимися: ограниченный сервисный ассортимент и относительно низкий показатель повторных визитов клиентов.</td></tr>
+      <tr><td class="star-tag">ЗАДАЧА</td><td>Обеспечить рост выручки и улучшить удержание клиентов на многолокационном портфеле.</td></tr>
+      <tr><td class="star-tag">ДЕЙСТВИЯ</td><td>Три одновременных действия: (1) нанял квалифицированных механиков для расширения сервисного ассортимента, открыв новые направления, включая полное выравнивание и пакеты ТО; (2) разработал и запустил пакетные сервисные акции для увеличения выручки за визит; (3) реализовал локальные мероприятия для укрепления бренда и привлечения новых клиентов. Параллельно обучал персонал клиентоориентированности.</td></tr>
+      <tr><td class="star-tag">РЕЗУЛЬТАТ</td><td>Выручка во втором году выросла на 15–18% по всему портфелю, принеся около $870K–$1M прироста годовой выручки. Удержание клиентов улучшилось на 20% за счёт улучшенного сервиса, поведения персонала и более последовательной работы с клиентами.</td></tr>
+    </table>
+  </div>
+
+  <div class="star-story">
+    <div class="star-story-title">16.4 — Развитие талантов и повышения помощников-операторов (Amazon) · У2</div>
+    <table class="star-table">
+      <tr><td class="star-tag">СИТУАЦИЯ</td><td>Как менеджер по операционной деятельности Amazon MGE1 у меня было 5 помощников-операторов — промежуточный уровень надзора между мной и 100+ напольными сотрудниками.</td></tr>
+      <tr><td class="star-tag">ЗАДАЧА</td><td>Отвечал не только за их повседневную эффективность, но и за развитие как будущих операционных лидеров.</td></tr>
+      <tr><td class="star-tag">ДЕЙСТВИЯ</td><td>Включал каждого помощника в планирование смен, анализ KPI и решение проблем, давая им доступ к полной операционной картине. Обучал коммуникации с персоналом, управлению эффективностью и дата-ориентированным решениям на основе данных сканера. Давал возрастающую ответственность и отстаивал их продвижение внутри компании.</td></tr>
+      <tr><td class="star-tag">РЕЗУЛЬТАТ</td><td>4 из 5 помощников-операторов повышены в ходе или после моей работы — 80% внутреннего продвижения. Этот результат отражает последовательность подхода к развитию на протяжении всего времени работы в Amazon.</td></tr>
+    </table>
+  </div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════ 17 ПРИЛОЖЕНИЕ -->
+<div class="page">
+  <div class="section-label">Часть V · Библиотека доказательств</div>
+  <div id="s17" class="navy-bar"><h2><span class="ch-num">17</span>Приложение — Оригиналы документов</h2></div>
+  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:12pt;">Следующие оригинальные документы доступны по запросу или в качестве отдельных вложений.</div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10pt;margin-bottom:14pt;">
+    <div style="border:0.5pt solid var(--border);padding:10pt 12pt;">
+      <div style="font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--navy);margin-bottom:6pt;">Академические документы</div>
+      <ul class="bullets">
+        <li>Сертификат HSBA MSc — Развитие бизнеса — 31 июля 2025 (Urkunde / Certificate, двуязычный DE/EN)</li>
+        <li>Оценка магистерской диссертации — итоговая оценка: 2.0 (хорошо) — рецензенты: проф. д-р Алькис Х. Отто и Николаус Эммер</li>
+        <li>Диплом BBA Экономика — Университет Кеннесо — 10 мая 2016 (подписан президентом и проректором)</li>
+      </ul>
+    </div>
+    <div style="border:0.5pt solid var(--border);padding:10pt 12pt;">
+      <div style="font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--navy);margin-bottom:6pt;">Рекомендательные письма</div>
+      <ul class="bullets">
+        <li>Проф. д-р Макс Йонс — вице-президент HSBA по обучению — 15 октября 2025 (2 страницы, подписан на бланке HSBA)</li>
+        <li>Проф. д-р Алькис Х. Отто — профессор экономики HSBA — 24 октября 2025 (2 страницы, подписан + штамп HSBA)</li>
+        <li>Проф. д-р Гётц Греве — профессор маркетинга и продаж HSBA — 9 октября 2025 (1 страница, подписан)</li>
+        <li>Адильбек Б. Тулекин — директор/основатель, Astana Stroi Invest 2030 — 19 июля 2022 (1 страница, подписан + корпоративная печать)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div style="background:var(--light);padding:12pt 14pt;border-left:4pt solid var(--gold);margin-bottom:14pt;">
+    <div style="font-size:8pt;font-weight:700;color:var(--navy);margin-bottom:4pt;">ПРИМЕЧАНИЕ ОБ УРОВНЯХ ДОСТОВЕРНОСТИ</div>
+    <p style="font-size:8pt;color:var(--body);margin:0;line-height:1.6;">Всем количественным утверждениям в этом досье присвоен уровень достоверности для использования на собеседованиях. <span class="tier-1"><strong>Уровень 1 (У1)</strong></span> — подтверждено: из официальных рекомендательных писем, публичных записей или официальных документов. Можно называть с полной уверенностью. <span class="tier-2"><strong>Уровень 2 (У2)</strong></span> — обоснованная оценка: восстановлено по памяти, контексту роли и отраслевым ориентирам. Называть в виде диапазонов или приближений. <span class="tier-3"><strong>Уровень 3 (У3)</strong></span> — качественное: масштаб и влияние описаны без конкретных цифр, используется там, где ответственная оценка невозможна.</p>
+  </div>
+
+  <div class="gold-line"></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt;margin-top:12pt;">
+    <div style="text-align:center;">
+      <div style="font-family:var(--serif);font-size:13pt;font-weight:700;color:var(--navy);">Karrieredossier</div>
+      <div style="font-size:7.5pt;color:var(--muted);margin-top:3pt;">Карьерное досье руководителя</div>
+    </div>
+    <div style="text-align:center;">
+      <div style="font-size:9pt;font-weight:600;color:var(--navy);">Алибек Нурмагамбетов</div>
+      <div style="font-size:7.5pt;color:var(--muted);margin-top:3pt;"><a href="mailto:alibek.nurmagambetov@outlook.com" style="color:var(--text-accent,#1a5fa8);text-decoration:none;">alibek.nurmagambetov@outlook.com</a></div>
+    </div>
+    <div style="text-align:center;">
+      <div style="font-size:9pt;color:var(--muted);">Гамбург, Германия</div>
+      <div style="font-size:7.5pt;color:var(--muted);margin-top:3pt;"> · Июнь 2026</div>
+    </div>
+  </div>
+  <div style="text-align:center;font-size:7pt;color:var(--border);margin-top:8pt;font-style:italic;">Конфиденциально. Только для целей трудоустройства. Единый источник истины для всех резюме, сопроводительных писем и подготовки к собеседованиям.</div>
+</div>
+
+<!-- ═══ LANGUAGE TOGGLE ═══ -->
+<div class="no-print" style="position:fixed;top:18px;right:22px;z-index:10000;background:#1F2D3D;border-radius:6px;padding:6px 14px;box-shadow:0 2px 8px rgba(0,0,0,0.25);display:flex;align-items:center;gap:10px;font-family:Inter,sans-serif;font-size:8pt;font-weight:700;letter-spacing:0.1em;">
+  <a href="index.html" style="color:rgba(255,255,255,0.55);text-decoration:none;" onmouseover="this.style.color='#C9A84C'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">EN</a>
+  <span style="color:rgba(255,255,255,0.3);">|</span>
+  <span style="color:#C9A84C;">RU</span>
+</div>
+
+</body>
+</html>
+
+<script>
+// Disable right-click
+document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
+
+// Disable text selection
+document.addEventListener('selectstart', function(e) { e.preventDefault(); });
+
+// Block Ctrl+S, Ctrl+P, Ctrl+U, Ctrl+A
+document.addEventListener('keydown', function(e) {
+  var k = e.key.toLowerCase();
+  if (e.ctrlKey && (k === 's' || k === 'u' || k === 'a')) {
+    e.preventDefault();
+    return false;
+  }
+  if (e.key === 'F12') { e.preventDefault(); return false; }
+});
+
+// Disable drag
+document.addEventListener('dragstart', function(e) { e.preventDefault(); });
+</script>

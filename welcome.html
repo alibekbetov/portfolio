@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alibek Nurmagambetov — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #1F2D3D;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* subtle background grid */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+  }
+
+  /* gold accent bar top */
+  .top-bar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(to right, #C9A84C, #E8D090, #C9A84C);
+  }
+
+  .container {
+    text-align: center;
+    max-width: 760px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #C9A84C;
+    margin-bottom: 20px;
+  }
+
+  .name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+
+  .tagline {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.06em;
+    margin-bottom: 48px;
+  }
+
+  .divider {
+    width: 60px;
+    height: 1.5px;
+    background: #C9A84C;
+    margin: 0 auto 48px;
+  }
+
+  .prompt {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 24px;
+  }
+
+  .cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 36px 40px 32px;
+    width: 240px;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: #C9A84C;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.25s ease;
+  }
+
+  .card:hover {
+    background: rgba(201,168,76,0.07);
+    border-color: rgba(201,168,76,0.4);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 48px rgba(0,0,0,0.3);
+  }
+
+  .card:hover::after {
+    transform: scaleX(1);
+  }
+
+  .card-flag {
+    font-size: 36px;
+    margin-bottom: 14px;
+    line-height: 1;
+  }
+
+  .card-lang {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+
+  .card-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 20px;
+  }
+
+  .card-cta {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #C9A84C;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s ease;
+  }
+
+  .card:hover .card-cta {
+    gap: 10px;
+  }
+
+  .card-arrow {
+    font-size: 12px;
+  }
+
+  /* original badge */
+  .badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #C9A84C;
+    color: #1F2D3D;
+    font-size: 7.5px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 3px 7px;
+    border-radius: 3px;
+  }
+
+  .footer {
+    margin-top: 56px;
+    font-size: 10px;
+    color: rgba(255,255,255,0.2);
+    letter-spacing: 0.08em;
+  }
+
+  .footer a {
+    color: rgba(255,255,255,0.3);
+    text-decoration: none;
+  }
+
+  .footer a:hover {
+    color: #C9A84C;
+  }
+</style>
+</head>
+<body>
+<div class="top-bar"></div>
+
+<div class="container">
+  <div class="eyebrow">Executive Career Portfolio</div>
+  <div class="name">Alibek Nurmagambetov<br><span style="font-weight:400;font-style:italic;font-size:0.65em;color:rgba(255,255,255,0.6);">Алибек Нурмагамбетов</span></div>
+  <div class="tagline">B2B Sales · Business Development · Key Account Management</div>
+  <div class="divider"></div>
+
+  <div class="prompt">Please select your language</div>
+
+  <div class="cards">
+
+    <a class="card" href="index.html">
+      <div class="badge">Original</div>
+      <div class="card-flag">🇬🇧</div>
+      <div class="card-lang">English</div>
+      <div class="card-label">Full portfolio in English</div>
+      <div class="card-cta">Read portfolio <span class="card-arrow">→</span></div>
+    </a>
+
+    <a class="card" href="index_ru.html">
+      <div class="card-flag">🇷🇺</div>
+      <div class="card-lang">Русский</div>
+      <div class="card-label">Полное досье на русском</div>
+      <div class="card-cta">Читать досье <span class="card-arrow">→</span></div>
+    </a>
+
+  </div>
+</div>
+
+<div class="footer">
+  Hamburg, Germany &nbsp;·&nbsp;
+  <a href="mailto:alibek.nurmagambetov@outlook.com">alibek.nurmagambetov@outlook.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/bekbetov" target="_blank">linkedin.com/in/bekbetov</a>
+  &nbsp;·&nbsp; Confidential · June 2026
+</div>
+
+</body>
+</html>
