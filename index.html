@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Karrieredossier — Alibek Nurmagambetov</title>
+<title>Executive Career Portfolio — Alibek Nurmagambetov</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -26,7 +26,7 @@
   /* ─── Reset ─────────────────────────────────────── */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { font-size: 10pt; }
-  body { font-family: var(--sans); color: var(--body); background: #fff; user-select: none; -webkit-user-select: none; }
+  body { font-family: var(--sans); color: var(--body); background: #fff; }
 
   /* ─── Utilities ─────────────────────────────────── */
   .page { width: 210mm; min-height: 297mm; margin: 0 auto 0; padding: 18mm 18mm 16mm; position: relative; background: #fff; }
@@ -183,6 +183,25 @@
     .page-break { page-break-after: always; break-after: page; }
     .chapter-header { margin: 0 -16mm 14pt; }
   }
+
+  /* ─── RESPONSIVE (screens only) ───────────────────── */
+  @media screen and (max-width: 900px) {
+    html { font-size: 11pt; }
+    .page, .cover { width: 100% !important; min-height: auto !important; padding: 20px 16px !important; }
+    .cover { display: block; }
+    .cover-inner { padding: 28px 18px !important; }
+    .cover-photo-box { position: static !important; margin: 0 0 20px 0; width: 120px; height: 150px; }
+    .cover-title { font-size: 28pt; }
+    .cover-name { font-size: 22pt; }
+    [style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
+    .cover-metrics, .dashboard-grid, .role-metrics, .star-grid { grid-template-columns: repeat(2, 1fr) !important; }
+    .chapter-header { margin: 0 -16px 14pt; padding: 14pt 16px; }
+    .timeline-line { display: none; }
+    .timeline-nodes { flex-wrap: wrap; gap: 14pt; justify-content: center; }
+    table { display: block; overflow-x: auto; }
+    .toc-row { flex-wrap: wrap; }
+    .rec-header { flex-direction: column; gap: 6pt; }
+  }
 </style>
 </head>
 <body>
@@ -196,12 +215,12 @@
       <img src="photo.jpg" alt="Alibek Nurmagambetov" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;border-radius:2pt;">
     </div>
 
-    <div class="cover-eyebrow">Karrieredossier</div>
+    <div class="cover-eyebrow">Career Portfolio</div>
     <div class="cover-title">EXECUTIVE<br>CAREER<br>PORTFOLIO</div>
-    <div class="cover-sub">Full-Cycle B2B Sales · New Business Acquisition · Key Account Management</div>
+    <div class="cover-sub">Business Development · Key Account Management · B2B Sales · Commercial Analytics</div>
     <div class="cover-divider"></div>
     <div class="cover-name">Alibek Nurmagambetov</div>
-    <div class="cover-tagline" style="margin-top:8pt;">Hamburg, Germany &nbsp;|&nbsp; <a href="mailto:alibek.nurmagambetov@outlook.com" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.35);">alibek.nurmagambetov@outlook.com</a></div>
+    <div class="cover-tagline" style="margin-top:8pt;">Hamburg, Germany (relocating to Kazakhstan) &nbsp;|&nbsp; <a href="mailto:alibek.nurmagambetov@outlook.com" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.35);">alibek.nurmagambetov@outlook.com</a></div>
     <div class="cover-tagline"><a href="https://linkedin.com/in/bekbetov" target="_blank" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(255,255,255,0.35);">linkedin.com/in/bekbetov</a></div>
 
     <div style="margin-top:30pt;">
@@ -231,15 +250,15 @@
     </div>
 
     <div class="cover-footer">
-      <div class="cover-footer-left">Confidential &nbsp;·&nbsp; For recruitment purposes only</div>
-      <div class="cover-footer-right">June 2026</div>
+      <div class="cover-footer-left">Hamburg &nbsp;·&nbsp; Relocating to Kazakhstan</div>
+      <div class="cover-footer-right">December 2026</div>
     </div>
   </div>
 </div>
 
 <!-- ═══════════════════════════════════════════════════ TABLE OF CONTENTS -->
 <div class="page page-break">
-  <div class="section-label">Karrieredossier</div>
+  <div class="section-label">Executive Career Portfolio</div>
   <div class="toc-title">Contents</div>
   <div class="thin-line"></div>
 
@@ -254,25 +273,18 @@
   <a class="toc-row" href="#s05"><span class="toc-num">06</span><span class="toc-label">Amazon — Area Operations Manager</span><span class="toc-sub">Braselton, GA, USA · 2017–2018</span></a>
   <a class="toc-row" href="#s06"><span class="toc-num">07</span><span class="toc-label">Bridgestone Americas — Sales Manager</span><span class="toc-sub">Atlanta, GA, USA · 2014–2017</span></a>
   <a class="toc-row" href="#s09"><span class="toc-num">08</span><span class="toc-label">Flagship Projects</span><span class="toc-sub">Housing Forecast · Amazon Optimisation · Hapag-Lloyd</span></a>
-  <a class="toc-row" href="#s10"><span class="toc-num">10</span><span class="toc-label">Leadership Philosophy</span><span class="toc-sub">Team building, talent development, coaching</span></a>
+  <a class="toc-row" href="#s10"><span class="toc-num">09</span><span class="toc-label">Leadership Philosophy</span><span class="toc-sub">Team building, talent development, coaching</span></a>
 
   <div class="toc-group-title">Part III — What Others Say</div>
-  <a class="toc-row" href="#s11"><span class="toc-num">11</span><span class="toc-label">Recommendations</span><span class="toc-sub">Prof. Dr. Max Johns · Prof. Dr. Alkis Otto · Prof. Dr. Goetz Greve · Astana Stroi Invest</span></a>
+  <a class="toc-row" href="#s11"><span class="toc-num">10</span><span class="toc-label">Recommendations</span><span class="toc-sub">Prof. Dr. Max Johns · Prof. Dr. Alkis Otto · Prof. Dr. Goetz Greve · Astana Stroi Invest</span></a>
 
   <div class="toc-group-title">Part IV — Credentials & Competencies</div>
-  <a class="toc-row" href="#s12"><span class="toc-num">12</span><span class="toc-label">Education</span><span class="toc-sub">HSBA Hamburg · Kennesaw State University · Georgia State</span></a>
-  <a class="toc-row" href="#s13"><span class="toc-num">13</span><span class="toc-label">Master's Thesis</span><span class="toc-sub">"Assessing the Impact of Price Variations on User Engagement and Acquisition in the Steam Marketplace"</span></a>
-  <a class="toc-row" href="#s14"><span class="toc-num">14</span><span class="toc-label">Skills Matrix</span><span class="toc-sub">Languages · Tools · Competencies</span></a>
+  <a class="toc-row" href="#s12"><span class="toc-num">11</span><span class="toc-label">Education</span><span class="toc-sub">HSBA Hamburg · Kennesaw State University · Georgia State</span></a>
+  <a class="toc-row" href="#s13"><span class="toc-num">12</span><span class="toc-label">Master's Thesis</span><span class="toc-sub">"Assessing the Impact of Price Variations on User Engagement and Acquisition in the Steam Marketplace"</span></a>
+  <a class="toc-row" href="#s14"><span class="toc-num">13</span><span class="toc-label">Skills Matrix</span><span class="toc-sub">Languages · Tools · Competencies</span></a>
 
-  <div class="toc-group-title">Part V — Evidence Library</div>
-  <a class="toc-row" href="#s15"><span class="toc-num">15</span><span class="toc-label">Achievement Library</span><span class="toc-sub">34 achievements across 5 roles, mapped by competency and confidence tier</span></a>
-  <a class="toc-row" href="#s16"><span class="toc-num">16</span><span class="toc-label">STAR Story Library</span><span class="toc-sub">5 interview-ready behavioural stories — all Tier 1 or Tier 2</span></a>
-  <a class="toc-row" href="#s17"><span class="toc-num">17</span><span class="toc-label">Appendix</span><span class="toc-sub">Original documents — diplomas, certificates, recommendations</span></a>
-
-  <div style="margin-top:20pt;padding:10pt 14pt;background:var(--light);border-left:3pt solid var(--gold);">
-    <div style="font-size:7.5pt;font-weight:700;color:var(--navy);margin-bottom:3pt;">HOW TO USE THIS DOCUMENT</div>
-    <p style="font-size:8pt;color:var(--muted);margin:0;">This portfolio is the single source of truth behind every CV, cover letter, and interview answer. All quantified claims carry a confidence tier: <strong>T1</strong> = verified (recommendation letter / public record), <strong>T2</strong> = defensible estimate (reconstructed from memory + benchmarks), <strong>T3</strong> = qualitative. Numbers can be presented with full confidence at T1; ranges at T2.</p>
-  </div>
+  <div class="toc-group-title">Part V — Contact</div>
+  <a class="toc-row" href="#s17"><span class="toc-num">14</span><span class="toc-label">Documents &amp; Contact</span><span class="toc-sub">Reference letters and certificates on request · CV download</span></a>
 </div>
 
 <!-- ═══════════════════════════════════════════════════ 01 BIOGRAPHY -->
@@ -280,13 +292,13 @@
   <div class="section-label">Part I · Who I Am</div>
   <div id="s01" class="navy-bar"><h2><span class="ch-num">01</span>Executive Biography</h2></div>
 
-  <p>I'm a B2B sales professional with 7+ years of experience running the full commercial cycle: self-sourcing pipeline from cold, running multi-stakeholder discovery, building business cases and commercial proposals, and closing complex deals with senior buyers across European and CIS markets. I've consistently carried revenue targets, managed multi-million pipelines, and built long-term relationships with decision-makers across logistics, infrastructure, energy, and professional services. I'm comfortable in environments where there's no inbound, no playbook, and no hand-holding: a territory and a number to hit.</p>
+  <p>I'm a commercial professional with 7+ years of experience across business development, key account management, B2B sales and commercial analytics: finding new business, taking complex deals through to close with senior buyers, and building the pricing, cost and ROI models behind each proposal. I've consistently carried revenue targets, managed multi-million pipelines, and used data to make the case for decisions that leadership acts on, across logistics, infrastructure, energy, and professional services. I'm comfortable in environments where there's no inbound, no playbook, and no hand-holding: a territory and a number to hit.</p>
 
   <p>I started my sales career at Bridgestone Americas, carrying a USD 5.8M annual quota across four locations in Atlanta. I built a B2B fleet account portfolio from scratch through cold outreach and referrals and improved customer retention by 20% by treating at-risk accounts with the same pipeline discipline as new business. Then came Amazon, where I led a 100+ person logistics team at one of the company's largest fulfilment centres, driving 15–18% throughput improvement through data-driven process redesign. That role gave me a working understanding of supply chain constraints and what delivery commitments actually mean at execution level, which directly informs client conversations in logistics and supply chain sales.</p>
 
   <p>Most recently at Astana Stroi Invest (DAL Group Holding), I self-sourced and managed a EUR 5M+ annual pipeline of 40+ new business opportunities, running the full cycle from cold outreach and qualification through discovery, proposal, multi-stakeholder negotiation, and close on deals valued EUR 500K–2M. I generated pipeline independently through targeted outbound with no inbound leads or marketing support, and built tailored commercial proposals and ROI models for each opportunity.</p>
 
-  <p>I completed my MSc in Business Development at HSBA Hamburg (2025) and hold a BBA in Economics from Kennesaw State University. I'm a native English and Russian speaker with working German, based in Hamburg with full EU work authorisation and no sponsorship required.</p>
+  <p>I completed my MSc in Business Development at HSBA Hamburg (2025) and hold a BBA in Economics from Kennesaw State University. I'm a native English and Russian speaker with working German and Kazakh, based in Hamburg with full EU work authorisation and no sponsorship required.</p>
 
   <div class="gold-line mt12"></div>
   <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt;margin-top:10pt;">
@@ -314,8 +326,9 @@
       <ul class="bullets" style="margin-top:4pt;">
         <li>English — Native / Bilingual</li>
         <li>Russian — Native / Bilingual</li>
-        <li>German — B1–B2 Working</li>
-        <li>Based in Hamburg, Germany</li>
+        <li>German — Working Proficiency</li>
+        <li>Kazakh — Working Proficiency</li>
+        <li>Based in Hamburg, relocating to Kazakhstan</li>
         <li>EU work authorisation</li>
       </ul>
     </div>
@@ -436,7 +449,7 @@
         <div class="timeline-dot"></div>
         <div class="timeline-year">2019–2023</div>
         <div class="timeline-co">Astana Stroi / DAL</div>
-        <div class="timeline-role">BD Analyst · €5M+ Pipeline</div>
+        <div class="timeline-role">BD Manager · €5M+ Pipeline</div>
         <div class="timeline-loc">Kazakhstan / EU</div>
       </div>
       <div class="timeline-node">
@@ -469,7 +482,7 @@
       </div>
       <div style="border:0.5pt solid var(--border);padding:8pt 10pt;text-align:center;background:var(--light);">
         <div style="font-family:var(--serif);font-size:16pt;font-weight:700;color:var(--gold);">DE</div>
-        <div style="font-size:7pt;color:var(--muted);margin-top:2pt;">Germany · 2022–present</div>
+        <div style="font-size:7pt;color:var(--muted);margin-top:2pt;">Germany · 2022–2025</div>
         <div style="font-size:7.5pt;color:var(--body);margin-top:4pt;">HSBA Hamburg<br>MSc 2025</div>
       </div>
     </div>
@@ -495,14 +508,14 @@
   <p>The Astana Stroi Invest role was where I developed my analytical depth most fully. Building investment cases from scratch (demand modelling, pricing analysis, scenario planning, financial metrics) across 40+ proposals and a EUR 5M+ annual pipeline gave me the structured, repeatable commercial methodology I now carry into every analysis. Concurrently, the HSBA MSc challenged me to add econometric rigour: regression modelling, SARIMA, and price elasticity. These are methods that bridge business judgement and quantitative evidence. The thesis on Steam Marketplace pricing dynamics applied this rigour to a real, complex dataset with 80,000+ data points.</p>
 
   <h4 class="sub-h">Where I Am Heading</h4>
-  <p>I'm targeting B2B sales, account management, and business development roles in Europe where closing complex deals, building pipeline from cold, and managing multi-stakeholder relationships at senior level creates direct commercial value. I'm particularly interested in environments where the sales cycle requires consultative selling, bespoke commercial proposals, and sustained relationship management. Hamburg is my base, Europe is my territory, and I have full EU work authorisation with no sponsorship required.</p>
+  <p>I'm targeting business development, key account management and B2B sales roles, as well as commercial analyst positions, in Kazakhstan, where closing complex deals, building pipeline from cold, managing multi-stakeholder relationships and backing each decision with solid numbers create direct commercial value. I'm particularly interested in environments where the sales cycle requires consultative selling, tailored commercial proposals and sustained relationship management. I'm relocating from Hamburg to Kazakhstan, and I'm a native Russian speaker with working Kazakh.</p>
 </div>
 
 <!-- ═══════════════════════════════════════════════════ 08 ASTANA STROI -->
 <div class="page page-break">
   <div class="section-label">Part II · What I Have Done</div>
   <div id="s08" class="chapter-header">
-    <div class="chapter-eyebrow">Chapter 08 · B2B Sales & Business Development</div>
+    <div class="chapter-eyebrow">Chapter 05 · B2B Sales & Business Development</div>
     <div class="chapter-title">Business Development Manager</div>
     <div class="chapter-meta">Astana Stroi Invest LLC (DAL Group Holding)<span>·</span>Kazakhstan & Europe<span>·</span>2019 – 2023</div>
   </div>
@@ -517,7 +530,7 @@
     <div class="role-metric"><div class="role-metric-val">7</div><div class="role-metric-lbl">Sectors Covered</div></div>
     <div class="role-metric"><div class="role-metric-val">C-Suite</div><div class="role-metric-lbl">Buyer Level</div></div>
     <div class="role-metric"><div class="role-metric-val">Multi</div><div class="role-metric-lbl">Stakeholder Deals</div></div>
-    <div class="role-metric"><div class="role-metric-val">T1</div><div class="role-metric-lbl">Analysis Formally Cited</div></div>
+    <div class="role-metric"><div class="role-metric-val">Cited</div><div class="role-metric-lbl">Analysis Formally Cited</div></div>
   </div>
 
   <h3 class="section-h">Responsibilities</h3>
@@ -542,7 +555,7 @@
 <div class="page page-break">
   <div class="section-label">Part II · What I Have Done</div>
   <div id="s05" class="chapter-header">
-    <div class="chapter-eyebrow">Chapter 05 · Earlier Career</div>
+    <div class="chapter-eyebrow">Chapter 06 · Earlier Career</div>
     <div class="chapter-title">Area Operations Manager</div>
     <div class="chapter-meta">Amazon (MGE1 Fulfilment Centre)<span>·</span>Braselton, Georgia, USA<span>·</span>January 2017 – September 2018</div>
   </div>
@@ -570,7 +583,7 @@
 <div class="page page-break">
   <div class="section-label">Part II · What I Have Done</div>
   <div id="s06" class="chapter-header">
-    <div class="chapter-eyebrow">Chapter 06 · Commercial & Sales Leadership</div>
+    <div class="chapter-eyebrow">Chapter 07 · Commercial & Sales Leadership</div>
     <div class="chapter-title">Sales Manager — Retail Operations</div>
     <div class="chapter-meta">Bridgestone Americas (Tires Plus / Firestone)<span>·</span>Southwest Atlanta, GA, USA<span>·</span>August 2014 – January 2017</div>
   </div>
@@ -600,14 +613,14 @@
 <!-- ═══════════════════════════════════════════════════ 09 FLAGSHIP PROJECTS -->
 <div class="page page-break">
   <div class="section-label">Part II · What I Have Done</div>
-  <div id="s09" class="navy-bar"><h2><span class="ch-num">09</span>Flagship Projects</h2></div>
+  <div id="s09" class="navy-bar"><h2><span class="ch-num">08</span>Flagship Projects</h2></div>
   <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:12pt;">The four projects that best define how I think, analyse, and deliver.</div>
 
   <div class="project-card">
     <div class="project-title">Housing Demand Forecasting During COVID-19</div>
     <span class="project-tag">Astana Stroi Invest</span>
     <span class="project-tag">2020–2021</span>
-    <span class="project-tag gold">TIER 1 — Formally Cited</span>
+    <span class="project-tag gold">Confirmed in reference letter</span>
     <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Context:</strong> COVID-19 had disrupted housing markets across Kazakhstan. DAL Group had active construction projects across three cities and needed to understand quickly which markets would sustain demand and which would weaken. Management needed evidence, not opinion.</p>
     <p style="font-size:9pt;"><strong>Approach:</strong> Integrated 8 variables (household income trends, unemployment rates, mortgage rate movements, regional population growth, historical apartment prices, construction permit data, historical housing sales volumes, and lockdown severity by region) across Nur-Sultan, Almaty, and Atyrau. Built best, expected, and worst-case demand scenarios for each city.</p>
     <p style="font-size:9pt;"><strong>Recommendation:</strong> Delay projects in markets with projected demand weakness; continue in resilient markets; shift product mix toward affordable/mid-market housing where appropriate.</p>
@@ -618,7 +631,6 @@
     <div class="project-title">Zone Optimisation & Throughput Improvement — Amazon MGE1</div>
     <span class="project-tag">Amazon</span>
     <span class="project-tag">2017–2018</span>
-    <span class="project-tag gold">TIER 2 — Defensible</span>
     <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Context:</strong> Outbound pick area at MGE1 was missing throughput targets. Associates were assigned to zones by availability rather than capability; the highest-volume zones weren't always staffed by the fastest pickers.</p>
     <p style="font-size:9pt;"><strong>Approach:</strong> Connected to individual scanner performance data (pick accuracy, walk/ride speed, break adherence, attendance, tenure) for all 100+ associates. Built performance profiles. Redesigned zone assignments to match fastest, most accurate pickers with highest-throughput zones.</p>
     <div class="project-impact">Impact: +15–18% throughput, −10–12% cost per unit, sustained through peak season. Solution held during Prime Day and Q4 surge (approx. 2× standard output).</div>
@@ -628,7 +640,6 @@
     <div class="project-title">Hapag-Lloyd Net Zero Positioning — HSBA Consulting Project</div>
     <span class="project-tag">HSBA Hamburg</span>
     <span class="project-tag">2023–2024</span>
-    <span class="project-tag gold">TIER 3 — Qualitative</span>
     <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Context:</strong> Part of the HSBA applied consulting curriculum — a real client engagement with Hapag-Lloyd, one of the world's largest container shipping companies, focused on the commercial positioning of their Net Zero decarbonisation pathway. The shipping industry faces growing pressure from freight customers, regulators, and investors to demonstrate credible emissions commitments; the question was how Hapag-Lloyd could differentiate its positioning relative to competitors making similar claims.</p>
     <p style="font-size:9pt;"><strong>Contribution:</strong> Competitive analysis of decarbonisation commitments and green shipping claims across major carriers (Maersk, MSC, CMA CGM, and others); identified where Hapag-Lloyd's approach was genuinely differentiated and where commitments were commoditised across the market. Contributed to stakeholder mapping and the final strategic positioning recommendations delivered to the client. Supported synthesis of findings across team workstreams and contributed to the final presentation to faculty and client representatives.</p>
     <div class="project-impact">Output delivered to a real commercial client as part of HSBA's applied consulting curriculum. Concurrent with Astana Stroi Invest role.</div>
@@ -638,7 +649,6 @@
     <div class="project-title">Sustainability Lead — PRME, StePs Stewardship & Nordzucker Innovation Day</div>
     <span class="project-tag">HSBA Hamburg</span>
     <span class="project-tag">Sep 2023 – Oct 2024</span>
-    <span class="project-tag gold">TIER 3 — Qualitative</span>
     <p style="margin:6pt 0 4pt;font-size:9pt;"><strong>Context:</strong> Across three overlapping HSBA consulting and sustainability projects, I took the lead role in planning, coordination, and client delivery — distinct from the Hapag-Lloyd project where my role was contributory.</p>
     <p style="font-size:9pt;"><strong>PRME Reporting:</strong> Led development of the HSBA PRME (Principles for Responsible Management Education) report — a formal accountability document submitted to the UN Global Compact. Managed implementation planning, stakeholder input coordination, and project handover to ensure continuity beyond my involvement.</p>
     <p style="font-size:9pt;"><strong>StePs Stewardship:</strong> Led launch preparation for StePs, an HSBA sustainability initiative, coordinating partner outreach, content development, and go-live logistics across internal and external stakeholders.</p>
@@ -650,11 +660,11 @@
 <!-- ═══════════════════════════════════════════════════ 10 LEADERSHIP -->
 <div class="page page-break">
   <div class="section-label">Part II · What I Have Done</div>
-  <div id="s10" class="navy-bar"><h2><span class="ch-num">10</span>Leadership Philosophy</h2></div>
+  <div id="s10" class="navy-bar"><h2><span class="ch-num">09</span>Leadership Philosophy</h2></div>
 
   <p>My approach to leadership is grounded in three principles: give people visibility into why their work matters, use data to have honest conversations, and develop the people around you before you need their promotions to prove you did.</p>
 
-  <h3 class="section-h">The Amazon Evidence</h3>
+  <h3 class="section-h">Amazon in Practice</h3>
   <p>At Amazon, I had 5 Process Assistants, the supervisory layer between me and 100+ floor associates. My job was not just to hit today's throughput numbers but to build a team that could hit tomorrow's. I gave each PA increasing responsibility over time: shift planning involvement, KPI review participation, data-driven coaching conversations. I advocated internally for their progression. Four of five were promoted, an 80% promotion rate that I believe reflects the consistency of the development approach rather than any single gesture.</p>
 
   <p>The zone redesign project also illustrates something important about how I lead: I used scanner data to have factual conversations with associates about performance, not as a punitive tool but as a coaching mechanism. Knowing that someone's pick accuracy improves significantly in the morning vs. the afternoon, or that they perform better in lower-density zones, allowed me to assign them to the work that suited them best. Associates responded positively to being placed in roles where they could succeed.</p>
@@ -683,8 +693,8 @@
 <!-- ═══════════════════════════════════════════════════ 11 RECOMMENDATIONS -->
 <div class="page page-break">
   <div class="section-label">Part III · What Others Say</div>
-  <div id="s11" class="navy-bar"><h2><span class="ch-num">11</span>Letters of Recommendation</h2></div>
-  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:14pt;">Four letters from professors and industry leaders. Full originals available in the Appendix.</div>
+  <div id="s11" class="navy-bar"><h2><span class="ch-num">10</span>Letters of Recommendation</h2></div>
+  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:14pt;">Four letters from professors and industry leaders. Full originals available on request.</div>
 
   <!-- Johns -->
   <div class="rec-card">
@@ -755,7 +765,7 @@
     <div class="rec-body">
       <div class="rec-quote">"His research of the dynamics of individual income and the effect of COVID-19 lockdown in Nur-Sultan helped us tremendously to predict the housing market in the city and in other locations of the country and avoid significant losses."</div>
       <div class="rec-quote">"The training that he provided for our sales department to improve clients' satisfaction and opening the line of communication with perspective and current clients has led to our significant edge over our competitors in a highly competitive construction market in Nur-Sultan and Almaty."</div>
-      <p>Director Tulekin wrote this letter when I was applying for the HSBA MSc programme. It directly substantiates the housing demand analysis achievement (Tier 1 verification), confirming that the work was used in real management decisions and contributed to commercial outcomes in Kazakhstan's competitive construction market.</p>
+      <p>Director Tulekin wrote this letter when I was applying for the HSBA MSc programme. It directly confirms the housing demand analysis, noting that the work was used in real management decisions and contributed to commercial outcomes in Kazakhstan's competitive construction market.</p>
     </div>
   </div>
 </div>
@@ -763,7 +773,7 @@
 <!-- ═══════════════════════════════════════════════════ 12 EDUCATION -->
 <div class="page page-break">
   <div class="section-label">Part IV · Credentials & Competencies</div>
-  <div id="s12" class="navy-bar"><h2><span class="ch-num">12</span>Education & Credentials</h2></div>
+  <div id="s12" class="navy-bar"><h2><span class="ch-num">11</span>Education & Credentials</h2></div>
 
   <table class="edu-table">
     <tr>
@@ -833,7 +843,7 @@
 <!-- ═══════════════════════════════════════════════════ 13 THESIS -->
 <div class="page page-break">
   <div class="section-label">Part IV · Credentials & Competencies</div>
-  <div id="s13" class="navy-bar"><h2><span class="ch-num">13</span>Master's Thesis</h2></div>
+  <div id="s13" class="navy-bar"><h2><span class="ch-num">12</span>Master's Thesis</h2></div>
 
   <div style="background:var(--light);border:0.5pt solid var(--border);padding:14pt 16pt;margin-bottom:14pt;">
     <div style="font-family:var(--serif);font-size:14pt;font-weight:600;color:var(--navy);line-height:1.4;margin-bottom:8pt;">"Assessing the Impact of Price Variations on User Engagement and Acquisition in the Steam Marketplace — A Study of Strategic Pricing Dynamics in Digital Game Platforms"</div>
@@ -884,7 +894,7 @@
 <!-- ═══════════════════════════════════════════════════ 14 SKILLS MATRIX -->
 <div class="page page-break">
   <div class="section-label">Part IV · Credentials & Competencies</div>
-  <div id="s14" class="navy-bar"><h2><span class="ch-num">14</span>Skills Matrix</h2></div>
+  <div id="s14" class="navy-bar"><h2><span class="ch-num">13</span>Skills Matrix</h2></div>
 
   <h3 class="section-h">Languages</h3>
   <div class="star-grid" style="margin-bottom:12pt;">
@@ -901,12 +911,12 @@
     <div class="star-row">
       <span class="star-label">German</span>
       <span class="stars">●●●</span><span class="stars-empty" style="color:var(--border);">●●</span>
-      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">B1–B2 Working</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Working Proficiency</span>
     </div>
     <div class="star-row">
       <span class="star-label">Kazakh</span>
-      <span class="stars">●●</span><span class="stars-empty" style="color:var(--border);">●●●</span>
-      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Basic</span>
+      <span class="stars">●●●</span><span class="stars-empty" style="color:var(--border);">●●</span>
+      <span style="font-size:7.5pt;color:var(--muted);margin-left:6pt;">Working Proficiency</span>
     </div>
   </div>
 
@@ -1005,139 +1015,24 @@
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════════════════ 15 ACHIEVEMENT LIBRARY -->
-<div class="page page-break">
-  <div class="section-label">Part V · Evidence Library</div>
-  <div id="s15" class="navy-bar"><h2><span class="ch-num">15</span>Achievement Library — Summary</h2></div>
-  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:8pt;">34 achievements across 5 roles. Full searchable library: 06_Achievement_Library.xlsx. <span class="tier-1">T1</span> = Verified &nbsp; <span class="tier-2">T2</span> = Defensible estimate &nbsp; <span class="tier-3">T3</span> = Qualitative</div>
-
-  <table class="ach-table">
-    <tr>
-      <th width="8%">ID</th><th width="14%">Role</th><th width="25%">Competency</th><th width="40%">Achievement</th><th width="7%">Tier</th><th width="6%">CV-Ready</th>
-    </tr>
-    <tr><td>A001</td><td>Amazon</td><td>Operational Excellence</td><td>Increased outbound pick throughput by 15–18% via scanner-data zone redesign</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>A002</td><td>Amazon</td><td>Cost Management</td><td>Reduced cost per unit by 10–12% through labour allocation improvements</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>A003</td><td>Amazon</td><td>Talent Development</td><td>Developed 5 PAs; 4 promoted (80% internal promotion rate)</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>A004</td><td>Amazon</td><td>People Management</td><td>Led 100+ associates across 12hr outbound pick operations</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>A005</td><td>Amazon</td><td>Analytics / Data</td><td>Built individual performance profiles from scanner data to drive zone decisions</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>A006</td><td>Amazon</td><td>Peak Management</td><td>Scaled to ~2× standard output during Prime Day / Q4 without safety incidents</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>B001</td><td>Bridgestone</td><td>Revenue Growth</td><td>Grew 4-store portfolio by 15–18% YoY in Year 2 (~$870K–$1M incremental)</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>B002</td><td>Bridgestone</td><td>Customer Retention</td><td>Improved customer retention by 20% through service quality and account management</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>B003</td><td>Bridgestone</td><td>Service Expansion</td><td>Expanded service capability by hiring mechanics — unlocked new revenue lines</td><td><span class="tier-3">T3</span></td><td>✓</td></tr>
-    <tr><td>B004</td><td>Bridgestone</td><td>Marketing / Demand</td><td>Designed and launched bundled service promotions and grassroots community events</td><td><span class="tier-3">T3</span></td><td>✓</td></tr>
-    <tr><td>B005</td><td>Bridgestone</td><td>B2B Account Mgmt</td><td>Managed enterprise fleet accounts (incl. Enterprise Auto Rental) across 4 stores</td><td><span class="tier-3">T3</span></td><td>✓</td></tr>
-    <tr><td>D001</td><td>DAL Group</td><td>Demand Forecasting</td><td>COVID housing demand analysis (8 vars, 3 cities) — formally cited, losses avoided</td><td><span class="tier-1">T1</span></td><td>✓</td></tr>
-    <tr><td>D002</td><td>DAL Group</td><td>Business Cases</td><td>Contributed to 40+ investment proposals and cases over 2+ years</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>D003</td><td>DAL Group</td><td>Standardisation</td><td>Standardised proposal structures across 3–4 project teams — improved comparability</td><td><span class="tier-3">T3</span></td><td>✓</td></tr>
-    <tr><td>D004</td><td>DAL Group</td><td>Financial Modelling</td><td>Built pricing / ROI models for €500K–€2M projects across 7 sectors</td><td><span class="tier-2">T2</span></td><td>✓</td></tr>
-    <tr><td>H001</td><td>HSBA</td><td>Research / Analytics</td><td>MSc thesis — econometric analysis of Steam pricing, 80,000+ data points, grade 2.0</td><td><span class="tier-1">T1</span></td><td>✓</td></tr>
-    <tr><td>H002</td><td>HSBA</td><td>Consulting Projects</td><td>Hapag-Lloyd Net Zero positioning; Nordzucker Innovation Day; PRME reporting</td><td><span class="tier-3">T3</span></td><td>✓</td></tr>
-  </table>
-</div>
-
-<!-- ═══════════════════════════════════════════════════ 16 STAR LIBRARY -->
-<div class="page page-break">
-  <div class="section-label">Part V · Evidence Library</div>
-  <div id="s16" class="navy-bar"><h2><span class="ch-num">16</span>STAR Story Library</h2></div>
-  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:12pt;">5 interview-ready behavioural stories. All Tier 1 or Tier 2. Use as-is or adapt to specific question framing.</div>
-
-  <div class="star-story">
-    <div class="star-story-title">16.1 — Zone Optimisation & Throughput Improvement (Amazon) · T2</div>
-    <table class="star-table">
-      <tr><td class="star-tag">SITUATION</td><td>Amazon MGE1 outbound pick area was not meeting throughput targets. Associates were assigned to zones based on availability rather than individual performance profiles; the highest-volume, fastest-moving zones were not always staffed by the most capable pickers.</td></tr>
-      <tr><td class="star-tag">TASK</td><td>As Area Operations Manager, I was responsible for improving throughput and reducing cost per unit without increasing headcount or overtime spend.</td></tr>
-      <tr><td class="star-tag">ACTION</td><td>I connected to the individual performance data captured by each associate's handheld scanner: pick accuracy, walk/ride speed, break adherence, attendance, and tenure. I built performance profiles for all 100+ associates and redesigned zone assignments, matching the fastest and most accurate pickers to the highest-throughput zones.</td></tr>
-      <tr><td class="star-tag">RESULT</td><td>Throughput increased by 15–18% and cost per unit dropped by 10–12%, measured against the pre-change baseline. The improvement sustained through multiple shifts and held during Prime Day / Q4 peak surge operations.</td></tr>
-    </table>
-  </div>
-
-  <div class="star-story">
-    <div class="star-story-title">16.2 — Housing Demand Forecasting (Astana Stroi Invest) · T1 — Recommendation Letter</div>
-    <table class="star-table">
-      <tr><td class="star-tag">SITUATION</td><td>During COVID-19, DAL Group had active construction across three Kazakhstani cities. Management needed to understand quickly which markets would sustain demand and which would weaken. The economic picture was changing rapidly: unemployment rising, mortgages tightening, lockdowns varying by region.</td></tr>
-      <tr><td class="star-tag">TASK</td><td>Provide an evidence-based demand forecast supporting real go/no-go and resource allocation decisions. Not opinions. Data.</td></tr>
-      <tr><td class="star-tag">ACTION</td><td>Gathered data across 8 variables: household income, unemployment, mortgage rates, population growth, apartment prices, construction permits, historical sales, lockdown severity. Compared Nur-Sultan, Almaty, and Atyrau across three demand scenarios (best/expected/worst). Recommended delaying high-risk projects; shifting mix toward affordable/mid-market.</td></tr>
-      <tr><td class="star-tag">RESULT</td><td>Management reallocated resources away from high-risk developments. Formally cited in recommendation letter from Director/Founder Adilbek B. Tulekin as having "helped management avoid significant losses."</td></tr>
-    </table>
-  </div>
-</div>
-
-<div class="page page-break">
-  <div class="section-label">Part V · Evidence Library — STAR Stories Continued</div>
-  <div style="margin-bottom:12pt;"></div>
-
-  <div class="star-story">
-    <div class="star-story-title">16.3 — Multi-Store Revenue Growth (Bridgestone) · T2</div>
-    <table class="star-table">
-      <tr><td class="star-tag">SITUATION</td><td>I inherited a portfolio of 4 Bridgestone retail stores (3 Tires Plus + 1 Firestone) in southwest Atlanta with combined revenue of ~$5.8M. Year 1 performance was adequate but not exceptional: limited service offerings and relatively low repeat customer rates.</td></tr>
-      <tr><td class="star-tag">TASK</td><td>Drive revenue growth and improve customer retention across the multi-location portfolio.</td></tr>
-      <tr><td class="star-tag">ACTION</td><td>Three simultaneous actions: (1) hired quality mechanics to expand service capability, enabling new lines including full alignment and tune-up packages; (2) designed and launched bundled service promotions to increase revenue per visit; (3) executed grassroots community events to build brand presence and drive new customer acquisition. In parallel, trained associates in customer centricity.</td></tr>
-      <tr><td class="star-tag">RESULT</td><td>Year 2 revenue grew 15–18% across the portfolio, generating approximately $870K to $1M in incremental annual revenue. Customer retention improved 20%, driven by better service capability, associate behaviour, and more consistent follow-up with accounts.</td></tr>
-    </table>
-  </div>
-
-  <div class="star-story">
-    <div class="star-story-title">16.4 — Talent Development & PA Promotions (Amazon) · T2</div>
-    <table class="star-table">
-      <tr><td class="star-tag">SITUATION</td><td>As Area Operations Manager at Amazon MGE1, I had 5 Process Assistants, the supervisory layer between me and 100+ floor associates.</td></tr>
-      <tr><td class="star-tag">TASK</td><td>Responsible not just for their day-to-day performance but for developing them as future operational leaders.</td></tr>
-      <tr><td class="star-tag">ACTION</td><td>Involved each PA in shift planning, KPI reviews, and problem-solving conversations, giving them exposure to the full operational picture. Coached them on associate communication, performance management, and data-driven decision-making from scanner systems. Gave increasing responsibility over time and advocated internally for their progression.</td></tr>
-      <tr><td class="star-tag">RESULT</td><td>4 of 5 Process Assistants promoted during or after my tenure, an 80% internal promotion rate. That outcome reflects the consistency of the development approach over the full duration of my time at Amazon.</td></tr>
-    </table>
-  </div>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════ 17 APPENDIX -->
+<!-- ═══ 14 DOCUMENTS & CONTACT -->
 <div class="page">
-  <div class="section-label">Part V · Evidence Library</div>
-  <div id="s17" class="navy-bar"><h2><span class="ch-num">17</span>Appendix — Original Documents</h2></div>
-  <div style="font-size:8.5pt;color:var(--muted);font-style:italic;margin-bottom:12pt;">The following original documents are available on request or as separate attachments.</div>
-
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10pt;margin-bottom:14pt;">
-    <div style="border:0.5pt solid var(--border);padding:10pt 12pt;">
-      <div style="font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--navy);margin-bottom:6pt;">Academic Credentials</div>
-      <ul class="bullets">
-        <li>HSBA MSc Certificate — Business Development — July 31, 2025 (Urkunde / Certificate, bilingual DE/EN)</li>
-        <li>Master's Thesis Assessment — Overall Grade: 2.0 (Good) — Examiners: Prof. Dr. Alkis H. Otto &amp; Nikolaus Emmer</li>
-        <li>BBA Economics Diploma — Kennesaw State University — May 10, 2016 (signed by President and Provost)</li>
-      </ul>
+  <div class="section-label">Part V · Contact</div>
+  <div id="s17" class="navy-bar"><h2><span class="ch-num">14</span>Documents &amp; Contact</h2></div>
+  <p>Diplomas, the HSBA MSc certificate and thesis assessment, and the four reference letters are available on request.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10pt;margin-top:12pt;">
+    <div style="border:0.5pt solid var(--border);padding:12pt 14pt;">
+      <div class="section-label">Contact</div>
+      <p style="margin:6pt 0 2pt;"><a href="mailto:alibek.nurmagambetov@outlook.com" style="color:var(--navy);">alibek.nurmagambetov@outlook.com</a></p>
+      <p style="margin:0 0 2pt;"><a href="https://linkedin.com/in/bekbetov" target="_blank" style="color:var(--navy);">linkedin.com/in/bekbetov</a></p>
+      <p style="margin:0;color:var(--muted);">Hamburg, Germany · Relocating to Kazakhstan</p>
     </div>
-    <div style="border:0.5pt solid var(--border);padding:10pt 12pt;">
-      <div style="font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--navy);margin-bottom:6pt;">Letters of Recommendation</div>
-      <ul class="bullets">
-        <li>Prof. Dr. Max Johns — HSBA VP Teaching & Didactics — October 15, 2025 (2 pages, signed on HSBA letterhead)</li>
-        <li>Prof. Dr. Alkis H. Otto — HSBA Professor of Economics — October 24, 2025 (2 pages, signed + HSBA stamp)</li>
-        <li>Prof. Dr. Goetz Greve — HSBA Professor of Marketing & Sales — October 9, 2025 (1 page, signed)</li>
-        <li>Adilbek B. Tulekin — Director/Founder, Astana Stroi Invest 2030 — July 19, 2022 (1 page, signed + company seal)</li>
-      </ul>
+    <div style="border:0.5pt solid var(--border);padding:12pt 14pt;">
+      <div class="section-label">Download my CV</div>
+      <p style="margin:6pt 0 2pt;"><a href="Alibek_Nurmagambetov_CV.pdf" download style="color:var(--navy);">English (PDF)</a></p>
+      <p style="margin:0;"><a href="Alibek_Nurmagambetov_CV_RU.pdf" download style="color:var(--navy);">Русский (PDF)</a></p>
     </div>
   </div>
-
-  <div style="background:var(--light);padding:12pt 14pt;border-left:4pt solid var(--gold);margin-bottom:14pt;">
-    <div style="font-size:8pt;font-weight:700;color:var(--navy);margin-bottom:4pt;">NOTE ON CONFIDENCE TIERS</div>
-    <p style="font-size:8pt;color:var(--body);margin:0;line-height:1.6;">All quantified claims in this portfolio are assigned a confidence tier for interview use. <span class="tier-1"><strong>Tier 1 (T1)</strong></span> figures are verified — drawn from formal recommendation letters, public records (UNCTAD FDI data), or official documents. They can be stated with full confidence. <span class="tier-2"><strong>Tier 2 (T2)</strong></span> figures are defensible estimates — reconstructed from memory, role context, and available industry benchmarks. Present as ranges or approximations. <span class="tier-3"><strong>Tier 3 (T3)</strong></span> entries are qualitative — scope and impact described without specific metrics, used where responsible estimation is not possible.</p>
-  </div>
-
-  <div class="gold-line"></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt;margin-top:12pt;">
-    <div style="text-align:center;">
-      <div style="font-family:var(--serif);font-size:13pt;font-weight:700;color:var(--navy);">Karrieredossier</div>
-      <div style="font-size:7.5pt;color:var(--muted);margin-top:3pt;">Executive Career Portfolio</div>
-    </div>
-    <div style="text-align:center;">
-      <div style="font-size:9pt;font-weight:600;color:var(--navy);">Alibek Nurmagambetov</div>
-      <div style="font-size:7.5pt;color:var(--muted);margin-top:3pt;"><a href="mailto:alibek.nurmagambetov@outlook.com" style="color:var(--text-accent,#1a5fa8);text-decoration:none;">alibek.nurmagambetov@outlook.com</a></div>
-    </div>
-    <div style="text-align:center;">
-      <div style="font-size:9pt;color:var(--muted);">Hamburg, Germany</div>
-      <div style="font-size:7.5pt;color:var(--muted);margin-top:3pt;"> · June 2026</div>
-    </div>
-  </div>
-  <div style="text-align:center;font-size:7pt;color:var(--border);margin-top:8pt;font-style:italic;">Confidential. For recruitment purposes only. Single source of truth for all CVs, cover letters, and interview preparation.</div>
-</div>
-
-<div class="no-print" style="position:fixed;bottom:28px;right:28px;z-index:9999;display:none;">
 </div>
 
 <!-- ═══ LANGUAGE TOGGLE ═══ -->
@@ -1149,24 +1044,3 @@
 
 </body>
 </html>
-
-<script>
-// Disable right-click
-document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
-
-// Disable text selection
-document.addEventListener('selectstart', function(e) { e.preventDefault(); });
-
-// Block Ctrl+S, Ctrl+P, Ctrl+U, Ctrl+A
-document.addEventListener('keydown', function(e) {
-  var k = e.key.toLowerCase();
-  if (e.ctrlKey && (k === 's' || k === 'u' || k === 'a')) {
-    e.preventDefault();
-    return false;
-  }
-  if (e.key === 'F12') { e.preventDefault(); return false; }
-});
-
-// Disable drag
-document.addEventListener('dragstart', function(e) { e.preventDefault(); });
-</script>
